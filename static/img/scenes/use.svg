@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="One page, three minutes, in the morning or in the evening: a sunrise, an open page with a timer, and a moon">
+<defs><radialGradient id="bg" cx="50%" cy="60%" r="70%"><stop offset="0" stop-color="#163050"/><stop offset="1" stop-color="#000a14"/></radialGradient></defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<!-- sunrise left -->
+<g stroke="#e0a33c" stroke-width="6" stroke-linecap="round" fill="none">
+<path d="M70 200 A60 60 0 0 1 190 200"/>
+<path d="M130 120v-22M80 140l-15-15M180 140l15-15M55 185l-22-6M205 185l22-6"/>
+</g>
+<line x1="40" y1="200" x2="220" y2="200" stroke="#e0a33c" stroke-width="4" stroke-linecap="round"/>
+<!-- moon right -->
+<path d="M480 95 a62 62 0 1 0 50 105 a50 50 0 1 1 -50 -105Z" fill="#f4efe6"/>
+<g fill="#f4efe6"><circle cx="420" cy="110" r="3"/><circle cx="548" cy="90" r="2.5"/><circle cx="540" cy="225" r="2"/></g>
+<!-- one open page -->
+<path d="M175 300 L300 280 L425 300 L425 520 L300 500 L175 520 Z" fill="#f4efe6"/>
+<line x1="300" y1="280" x2="300" y2="500" stroke="#b9842f" stroke-width="3"/>
+<g stroke="#8a95a5" stroke-width="5" stroke-linecap="round"><path d="M200 330h75M200 355h75M200 380h60M200 405h75M325 330h75M325 355h55"/></g>
+<!-- 3-minute timer on right page -->
+<circle cx="362" cy="425" r="42" fill="none" stroke="#e0a33c" stroke-width="6"/>
+<path d="M362 425 V393 A32 32 0 0 1 394 425 Z" fill="#e0a33c"/>
+<rect x="354" y="372" width="16" height="9" rx="2" fill="#e0a33c"/>
+<text x="300" y="575" text-anchor="middle" font-family="Montserrat, Gill Sans, Lato, sans-serif" font-size="26" letter-spacing="6" fill="#e0a33c">1 PAGE · 3 MINUTES</text>
+</svg>

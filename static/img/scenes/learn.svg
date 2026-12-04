@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="A large number three surrounded by question marks: three questions that run through the whole year">
+<defs><radialGradient id="bg" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#163050"/><stop offset="1" stop-color="#000a14"/></radialGradient></defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<circle cx="300" cy="300" r="190" fill="none" stroke="#d29b45" stroke-opacity=".35" stroke-width="3"/>
+<circle cx="300" cy="300" r="225" fill="none" stroke="#d29b45" stroke-opacity=".15" stroke-width="2" stroke-dasharray="6 10"/>
+<text x="300" y="395" text-anchor="middle" font-family="Montserrat, Gill Sans, Lato, sans-serif" font-weight="600" font-size="280" fill="#e0a33c">3</text>
+<g font-family="Montserrat, Gill Sans, Lato, sans-serif" font-weight="600" fill="#f4efe6" text-anchor="middle">
+<text x="135" y="200" font-size="90">?</text>
+<text x="470" y="170" font-size="70" fill-opacity=".85">?</text>
+<text x="465" y="470" font-size="100">?</text>
+</g>
+</svg>

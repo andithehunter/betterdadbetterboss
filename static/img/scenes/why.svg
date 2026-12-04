@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Work and family, first split by a crack, then welded together into one strong seam">
+<defs>
+<radialGradient id="bg" cx="50%" cy="62%" r="70%"><stop offset="0" stop-color="#163050"/><stop offset="1" stop-color="#000a14"/></radialGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd58a" stop-opacity=".95"/><stop offset=".35" stop-color="#e0a33c" stop-opacity=".45"/><stop offset="1" stop-color="#e0a33c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<!-- family side: house -->
+<g fill="none" stroke="#f4efe6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M70 300 L160 225 L250 300"/><path d="M90 285 V400 H230 V285"/><rect x="135" y="335" width="40" height="65"/>
+</g>
+<!-- work side: office tower + briefcase -->
+<g fill="none" stroke="#f4efe6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<rect x="345" y="210" width="70" height="190"/><rect x="425" y="270" width="80" height="130"/>
+<path d="M360 240h40M360 270h40M360 300h40M360 330h40M440 300h50M440 330h50M440 360h50" stroke-width="4"/>
+</g>
+<!-- ground -->
+<line x1="60" y1="400" x2="540" y2="400" stroke="#f4efe6" stroke-opacity=".35" stroke-width="3"/>
+<!-- crack (top) turning into weld (bottom) -->
+<path d="M278 40 L322 40 L306 95 L326 140 L304 190 L318 228 L300 268 L294 268 L298 228 L284 190 L300 140 L282 95 Z" fill="#000a14" stroke="#8a95a5" stroke-width="2.5" stroke-linejoin="bevel"/>
+<path d="M296 262 C300 300, 300 300, 300 330 V540" fill="none" stroke="#e0a33c" stroke-width="10" stroke-linecap="round"/>
+<g fill="none" stroke="#ffd58a" stroke-width="4" stroke-linecap="round">
+<path d="M288 300h24M288 340h24M288 380h24M288 420h24M288 460h24M288 500h24"/>
+</g>
+<circle cx="298" cy="272" r="70" fill="url(#glow)"/>
+<g stroke="#ffd58a" stroke-width="3" stroke-linecap="round">
+<path d="M298 272 l-38 -26M298 272 l42 -20M298 272 l-46 8M298 272 l44 14M298 272 l-20 -42M298 272 l24 -40"/>
+</g>
+<circle cx="298" cy="272" r="7" fill="#fff4dc"/>
+</svg>

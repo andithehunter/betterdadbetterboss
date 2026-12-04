@@ -439,3 +439,20 @@ a:hover { color: var(--gold-soft); }
 @media (max-width: 860px) { .site-header .nav-desk { display: none; } }
 .site-header .sub a { text-transform: none; letter-spacing: 0; font-size: .95rem; }
 .site-header .nav-mob nav > ul > li > a { font-size: .85rem; }
+
+/* ---------- round 4 ---------- */
+.day-meta { display: block; margin: 0 0 1.75rem; }
+.day-meta p { margin: 0; }
+.dm-phase { color: var(--gold); font-size: .8rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.dm-month { color: #c3ccd8; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; margin-top: .3rem !important; }
+.dm-day { margin-top: 2.5rem !important; display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem 1rem; }
+.dm-day .day-no { color: var(--cream); font-size: 1.6rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.dm-attr { color: var(--gold-soft); font-size: 1.05rem; letter-spacing: .04em; }
+.wheel .wm-m { font-size: 19px; }
+.wheel .wm-c { font-size: 14px; }
+.wheel .wp-n { font-size: 18px; }
+.pbox-q { display: block; margin-top: .2rem; color: #c3ccd8; font-weight: 400; letter-spacing: .12em; }
+.card img, .card-wheel { aspect-ratio: 1 / 1; object-position: center; }
+.wheel .wm-m { font-size: 21px; }
+.wheel .wm-c { font-size: 16.5px; }
+.wheel .wp-t { font-size: 12px; }

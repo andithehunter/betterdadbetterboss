@@ -196,7 +196,12 @@ ${body}
 
 // ---------- pages ----------
 function headerLine(d) {
-  return `<p class="day-meta"><span>${esc(d.phase)} · ${esc(d.month)} · ${esc(d.chapter)}</span><span class="nw"><span class="sep">|</span> <span class="day-no">Day ${d.day}</span></span><span class="nw"><span class="sep">|</span> ${esc(d.attribute)}</span></p>`;
+  const p = phaseOf(d.month);
+  return `<div class="day-meta">
+        <p class="dm-phase">Phase ${p.n} · ${esc(p.name)}</p>
+        <p class="dm-month">${esc(d.month)} · ${esc(d.chapter)}</p>
+        <p class="dm-day"><span class="day-no">Day ${d.day}</span><span class="dm-attr">${esc(d.attribute)}</span></p>
+      </div>`;
 }
 
 function dayPage(d, prev, next) {
@@ -276,7 +281,7 @@ function homePage() {
     <p class="eyebrow">Introduction</p>
     <h2 class="band-h">Before you start</h2>
     <div class="cards">${INTRO.map(
-      (s, i) => `<a class="card" href="/introduction/${s.id}">${s.img ? `<img src="${imgSrc(s.img)}" alt="" width="600" height="720" loading="lazy">` : `<div class="card-wheel">${wheelSvg({ size: 300 })}</div>`}<span class="card-n">Chapter ${i + 1}</span><strong>${esc(s.title)}</strong><span>${esc(s.short)}</span></a>`,
+      (s, i) => `<a class="card" href="/introduction/${s.id}">${s.img ? `<img src="${imgSrc(s.img)}" alt="" width="600" height="600" loading="lazy">` : `<div class="card-wheel">${wheelSvg({ size: 300 })}</div>`}<span class="card-n">Chapter ${i + 1}</span><strong>${esc(s.title)}</strong><span>${esc(s.short)}</span></a>`,
     ).join('')}</div>
   </div>
 </section>
@@ -419,7 +424,7 @@ function menuItems() {
   return [
     TODAY_URL ? { label: 'Today', href: TODAY_URL, cls: 'nav-today' } : null,
     { label: 'Introduction', href: '/introduction', sub: INTRO.map((x) => ({ label: x.title, href: `/introduction/${x.id}` })) },
-    { label: 'Phases', href: '/introduction/grow', sub: PHASES.map((p) => ({ label: `Phase ${p.n} · ${p.name}`, href: `/introduction/grow#phase-${p.n.toLowerCase()}` })) },
+    { label: 'Phases', href: '/introduction/grow', sub: PHASES.map((p) => ({ label: `Phase ${p.n} · ${p.name} · ${p.range}`, href: `/introduction/grow#phase-${p.n.toLowerCase()}` })) },
     { label: 'Contents', href: '/contents', sub: book.months.map((m) => ({ label: `${m.month} · ${m.chapter}`, href: monthUrl(m.month) })) },
     { label: 'Search', href: '/search' },
     { label: 'About', href: '/about', sub: [{ label: 'About the Curator', href: '/about#curator' }, { label: 'Is this an AI book?', href: '/about#ai' }] },
@@ -485,7 +490,7 @@ const PHASES = [
   { n: 'II', name: 'Master Yourself', dir: 'Inside to outside', months: ['April', 'May', 'June'] },
   { n: 'III', name: 'Lead & Connect', dir: 'Outside to outside', months: ['July', 'August', 'September'] },
   { n: 'IV', name: 'Release & Pass On', dir: 'Outside to inside', months: ['October', 'November', 'December'] },
-].map((p, i) => ({ ...p, sub: phaseTexts[i].sub, text: phaseTexts[i].text }));
+].map((p, i) => ({ ...p, q: `Q${i + 1}`, range: ['Jan–Mar', 'Apr–Jun', 'Jul–Sep', 'Oct–Dec'][i], sub: phaseTexts[i].sub, text: phaseTexts[i].text }));
 const monthSlug = (m) => m.toLowerCase();
 const monthUrl = (m) => `/year/${monthSlug(m)}`;
 const published = new Map(days.map((d) => [d.day, d]));
@@ -493,10 +498,10 @@ const phaseOf = (month) => PHASES.find((x) => x.months.includes(month));
 const dayLink = (n, month) => (published.has(n) ? dayUrl(n) : `${monthUrl(month)}#day-${n}`);
 
 const INTRO = [
-  { id: 'why', title: 'Why Should You Read This Book?', short: 'Work and family are not two competing worlds.', img: 'office', alt: 'A man reading in his office at dusk' },
-  { id: 'learn', title: 'What Will You Learn From This Book?', short: 'Three questions that run through the whole year.', img: 'home', alt: 'A father reading on the floor while his child plays' },
-  { id: 'use', title: 'How Should You Use This Book?', short: 'One page, three minutes, morning or evening.', img: 'bed', alt: 'A man reading in bed by lamplight' },
-  { id: 'grow', title: 'How Will This Book Help You Grow?', short: 'From inside, to outside, and back within.', img: null },
+  { id: 'why', title: 'Why Should You Read This Book?', short: 'Work and family are not two competing worlds.', img: 'why', alt: 'A crack between work and family, welded into one strong seam' },
+  { id: 'learn', title: 'What Will You Learn From This Book?', short: 'Three questions that run through the whole year.', img: 'learn', alt: 'A large number three with question marks' },
+  { id: 'use', title: 'How Should You Use This Book?', short: 'One page, three minutes, morning or evening.', img: 'use', alt: 'Sunrise, an open page with a three-minute timer, and a moon' },
+  { id: 'grow', title: 'How Will This Book Help You Grow?', short: 'From inside, to outside, and back within.', img: 'grow', alt: 'Rings growing from the centre outward, and a path back within' },
 ];
 const imgSrc = (img) => (img === 'cover' ? '/img/cover-800.jpg' : `/img/scenes/${img}.svg`);
 
@@ -512,13 +517,13 @@ function wheelSvg({ size = 560, current } = {}) {
     const a0 = -135 + i * 30, a1 = a0 + 30, mid = a0 + 15;
     const [tx, ty] = pt((R + r1) / 2, mid);
     const [c1, c2] = m.chapter.split(' & ');
-    s += `<a href="${monthUrl(m.month)}" class="wm${current === m.month ? ' on' : ''}"><title>${esc(m.month)}: ${esc(m.chapter)}</title><path d="${arc(R, r1, a0, a1)}"/><text x="${tx.toFixed(1)}" y="${(ty - 6).toFixed(1)}" class="wm-m">${esc(m.month)}</text><text x="${tx.toFixed(1)}" y="${(ty + 12).toFixed(1)}" class="wm-c">${esc(c1)} &amp;</text><text x="${tx.toFixed(1)}" y="${(ty + 26).toFixed(1)}" class="wm-c">${esc(c2 || '')}</text></a>`;
+    s += `<a href="${monthUrl(m.month)}" class="wm${current === m.month ? ' on' : ''}"><title>${esc(m.month)}: ${esc(m.chapter)}</title><path d="${arc(R, r1, a0, a1)}"/><text x="${tx.toFixed(1)}" y="${(ty - 12).toFixed(1)}" class="wm-m">${esc(m.month)}</text><text x="${tx.toFixed(1)}" y="${(ty + 10).toFixed(1)}" class="wm-c">${esc(c1)} &amp;</text><text x="${tx.toFixed(1)}" y="${(ty + 30).toFixed(1)}" class="wm-c">${esc(c2 || '')}</text></a>`;
   });
   PHASES.forEach((p, i) => {
     const a0 = -135 + i * 90, a1 = a0 + 90, mid = a0 + 45;
     const [tx, ty] = pt((r1 + r2) / 2, mid);
     const rot = i === 1 ? 90 : i === 3 ? -90 : 0;
-    s += `<g class="wp"><path d="${arc(r1, r2, a0, a1)}"/><g transform="rotate(${rot} ${tx.toFixed(1)} ${ty.toFixed(1)})"><text x="${tx.toFixed(1)}" y="${(ty - 4).toFixed(1)}" class="wp-n">${p.n}</text><text x="${tx.toFixed(1)}" y="${(ty + 13).toFixed(1)}" class="wp-t">${esc(p.name.toUpperCase())}</text></g></g>`;
+    s += `<g class="wp"><path d="${arc(r1, r2, a0, a1)}"/><g transform="rotate(${rot} ${tx.toFixed(1)} ${ty.toFixed(1)})"><text x="${tx.toFixed(1)}" y="${(ty - 4).toFixed(1)}" class="wp-n">${p.n} · ${p.q}</text><text x="${tx.toFixed(1)}" y="${(ty + 13).toFixed(1)}" class="wp-t">${esc(p.name.toUpperCase())}</text></g></g>`;
   });
   s += `<circle cx="${c}" cy="${c}" r="${r2 - 6}" class="wc"/><text x="${c}" y="${c - 22}" class="wc-t">FROM INSIDE</text><text x="${c}" y="${c}" class="wc-t">TO OUTSIDE</text><text x="${c}" y="${c + 22}" class="wc-t">AND BACK WITHIN</text>`;
   return `<svg class="wheel" viewBox="0 0 600 600" width="${size}" height="${size}" role="img" aria-label="The year in four phases and twelve months">${s}</svg>`;
@@ -527,7 +532,7 @@ function wheelSvg({ size = 560, current } = {}) {
 function phaseBoxes({ full = false } = {}) {
   return `<div class="phase-boxes">${PHASES.map(
     (p) => `<div class="pbox" id="phase-${p.n.toLowerCase()}">
-  <p class="pbox-n">Phase ${p.n}</p>
+  <p class="pbox-n">Phase ${p.n} <span class="pbox-q">${p.q} · ${p.range}</span></p>
   <h3>${full ? esc(p.name) : `<a href="/introduction/grow#phase-${p.n.toLowerCase()}">${esc(p.name)}</a>`}</h3>
   <p class="pbox-sub">${esc(p.sub)}</p>
   ${full ? p.text.map((t) => `<p>${esc(t)}</p>`).join('') : ''}
@@ -552,7 +557,7 @@ function introIndexPage() {
 <header class="month-head"><div class="wrap-wide"><p class="eyebrow">Introduction</p><h1>Before you start</h1><p class="month-chapter">Four short chapters about why this book exists and how to use it.</p></div></header>
 <div class="wrap-wide page">
   <div class="cards">${INTRO.map(
-    (s, i) => `<a class="card" href="/introduction/${s.id}">${s.img ? `<img src="${imgSrc(s.img)}" alt="" width="600" height="720" loading="lazy">` : `<div class="card-wheel">${wheelSvg({ size: 300 })}</div>`}<span class="card-n">Chapter ${i + 1}</span><strong>${esc(s.title)}</strong><span>${esc(s.short)}</span></a>`,
+    (s, i) => `<a class="card" href="/introduction/${s.id}">${s.img ? `<img src="${imgSrc(s.img)}" alt="" width="600" height="600" loading="lazy">` : `<div class="card-wheel">${wheelSvg({ size: 300 })}</div>`}<span class="card-n">Chapter ${i + 1}</span><strong>${esc(s.title)}</strong><span>${esc(s.short)}</span></a>`,
   ).join('')}</div>
 </div>`;
   return layout({ title: 'Introduction', path: '/introduction', body, bodyClass: 'page-light' });
@@ -561,7 +566,7 @@ function introIndexPage() {
 function introSectionPage(s, i) {
   let html = readFileSync(join(ROOT, `src/intro/${s.id}.html`), 'utf8');
   html = html.replace(/<h2 id="\w+">.*?<\/h2>/, '').replace(/\{\{CURATOR\}\}/g, esc(site.curator));
-  const wide = !s.img;
+  const wide = s.id === 'grow';
   html = html.replace('{{PHASEBOXES}}', '').replace('{{WHEEL}}', '');
   const prev = INTRO[i - 1], next = INTRO[i + 1];
   const body = `
@@ -570,7 +575,7 @@ function introSectionPage(s, i) {
   ${introNav(s.id)}
   <div class="${wide ? 'intro-wide' : 'intro-split'}">
     <div class="prose intro-text">${html}</div>
-    ${s.img ? `<figure class="intro-img"><img src="${imgSrc(s.img)}" alt="${esc(s.alt)}" width="600" height="720"></figure>` : `<figure class="wheel-fig dark intro-wheel">${wheelSvg({ size: 520 })}</figure>`}
+    ${!wide ? `<figure class="intro-img"><img src="${imgSrc(s.img)}" alt="${esc(s.alt)}" width="600" height="600"></figure>` : `<figure class="wheel-fig dark intro-wheel">${wheelSvg({ size: 520 })}</figure>`}
   </div>
   ${wide ? `<h2 class="sec-h">The four phases</h2>${phaseBoxes({ full: true })}<p class="center-note">Click a month to see its guiding questions and all its days.</p>` : ''}
   <nav class="pager" aria-label="Introduction navigation">
@@ -607,7 +612,7 @@ function monthPage(m, i) {
   const body = `
 <header class="month-head">
   <div class="wrap">
-    <p class="eyebrow">Phase ${p.n} · ${esc(p.name)}</p>
+    <p class="eyebrow">Phase ${p.n} · ${esc(p.name)} · ${p.q}</p>
     <h1>${esc(m.month)}</h1>
     <p class="month-chapter">${esc(m.chapter)}</p>
     <p class="month-range">Days ${all[0].day} to ${all[all.length - 1].day}</p>
