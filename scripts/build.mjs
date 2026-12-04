@@ -33,6 +33,15 @@ const paragraphs = (text) =>
     .map((p) => `<p>${inline(p.replace(/\n/g, ' '))}</p>`)
     .join('\n');
 
+// Spam protection without JavaScript: shown as "name [at] domain", every character as an HTML entity,
+// no mailto link, so simple address harvesters find no address pattern in the source.
+const protectEmail = (email = '') => {
+  const [user, domain] = email.split('@');
+  if (!domain) return esc(email);
+  const ent = (t) => [...t].map((ch) => `&#${ch.codePointAt(0)};`).join('');
+  return `<span class="email">${ent(user)} [at] ${ent(domain.replace(/\./g, ' . ')).replace(/&#32;&#46;&#32;/g, ' [dot] ')}</span>`;
+};
+
 const pad = (n) => String(n).padStart(3, '0');
 const slug = (n) => `day-${pad(n)}`;
 const dayUrl = (n) => `/days/${slug(n)}`;
@@ -317,6 +326,7 @@ function staticPage(file, path, title, lang = 'en') {
     SITE_URL: site.url,
     DATE: BUILD_DATE.toISOString().slice(0, 10),
   };
+  html = html.replace(/\{\{EMAIL\}\}/g, protectEmail(im.email));
   html = html.replace(/\{\{(\w+)\}\}/g, (_, k) => esc(vars[k] ?? ''));
   let out = layout({ title, path, body: `<div class="page wrap prose">${html}</div>`, bodyClass: 'page-light' });
   if (lang !== 'en') out = out.replace('<html lang="en">', `<html lang="${lang}">`);
