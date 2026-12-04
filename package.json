@@ -1,0 +1,12 @@
+{
+  "name": "betterdadbetterboss",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for the book Better Dad, Better Boss",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs --drafts && node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
