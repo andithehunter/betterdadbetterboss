@@ -174,14 +174,7 @@ ${extraHead}
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="brand" href="/">Better Dad, <span>Better Boss</span></a>
-  <nav aria-label="Main">
-    ${TODAY_URL ? `<a href="${TODAY_URL}" class="nav-today">Today</a>` : ''}
-    <a href="/introduction">Introduction</a>
-    <a href="/introduction/grow">Phases</a>
-    <a href="/contents">Contents</a>
-    <a href="/search">Search</a>
-    <a href="/about">About</a>
-  </nav>
+  ${mainNav()}
 </header>
 <main id="main">
 ${body}
@@ -418,6 +411,30 @@ function sitemap() {
 ${paths.map((p) => `  <url><loc>${abs(p)}</loc></url>`).join('\n')}
 </urlset>
 `;
+}
+
+
+// ---------- main menu with sub-chapters ----------
+function menuItems() {
+  return [
+    TODAY_URL ? { label: 'Today', href: TODAY_URL, cls: 'nav-today' } : null,
+    { label: 'Introduction', href: '/introduction', sub: INTRO.map((x) => ({ label: x.title, href: `/introduction/${x.id}` })) },
+    { label: 'Phases', href: '/introduction/grow', sub: PHASES.map((p) => ({ label: `Phase ${p.n} · ${p.name}`, href: `/introduction/grow#phase-${p.n.toLowerCase()}` })) },
+    { label: 'Contents', href: '/contents', sub: book.months.map((m) => ({ label: `${m.month} · ${m.chapter}`, href: monthUrl(m.month) })) },
+    { label: 'Search', href: '/search' },
+    { label: 'About', href: '/about', sub: [{ label: 'About the Curator', href: '/about#curator' }, { label: 'Is this an AI book?', href: '/about#ai' }] },
+  ].filter(Boolean);
+}
+function mainNav() {
+  const items = menuItems();
+  const sub = (it) => (it.sub ? `<ul class="sub">${it.sub.map((x) => `<li><a href="${x.href}">${esc(x.label)}</a></li>`).join('')}</ul>` : '');
+  const desk = `<nav class="nav-desk" aria-label="Main"><ul>${items
+    .map((it) => `<li class="${it.sub ? 'has-sub' : ''}"><a href="${it.href}"${it.cls ? ` class="${it.cls}"` : ''}>${esc(it.label)}</a>${sub(it)}</li>`)
+    .join('')}</ul></nav>`;
+  const mob = `<details class="nav-mob"><summary aria-label="Menu"><span class="burger" aria-hidden="true"></span>Menu</summary><nav aria-label="Main (mobile)"><ul>${items
+    .map((it) => `<li><a href="${it.href}"${it.cls ? ` class="${it.cls}"` : ''}>${esc(it.label)}</a>${sub(it)}</li>`)
+    .join('')}</ul></nav></details>`;
+  return desk + mob;
 }
 
 // ---------- book cover, rebuilt as SVG so the lettering stays sharp ----------
