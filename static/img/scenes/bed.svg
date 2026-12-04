@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Illustration: a man reading in bed by lamplight">
+<defs><radialGradient id="g" cx="20%" cy="45%" r="60%"><stop offset="0" stop-color="#e8b25a" stop-opacity=".9"/><stop offset=".45" stop-color="#7a5a2c" stop-opacity=".3"/><stop offset="1" stop-color="#000a14" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="720" fill="#000a14"/>
+<rect width="600" height="720" fill="url(#g)"/>
+<!-- window with moon -->
+<rect x="360" y="90" width="180" height="200" fill="#0b1a2c" stroke="#d29b45" stroke-opacity=".5" stroke-width="3"/><line x1="450" y1="90" x2="450" y2="290" stroke="#d29b45" stroke-opacity=".5" stroke-width="3"/>
+<path d="M500 140 a24 24 0 1 0 14 40 a20 20 0 1 1 -14 -40Z" fill="#e7c58c"/>
+<g fill="#e7c58c" fill-opacity=".7"><circle cx="390" cy="130" r="2"/><circle cx="420" cy="200" r="1.5"/><circle cx="480" cy="250" r="1.5"/></g>
+<!-- bedside table + lamp -->
+<rect x="40" y="430" width="90" height="170" fill="#05101c"/><rect x="80" y="370" width="8" height="60" fill="#05101c"/><path d="M55 370 L113 370 L100 330 L68 330Z" fill="#d29b45"/>
+<!-- bed -->
+<rect x="150" y="360" width="22" height="260" fill="#05101c"/>
+<rect x="150" y="500" width="420" height="80" fill="#0b1a2c"/><rect x="150" y="580" width="420" height="20" fill="#05101c"/>
+<path d="M175 430 Q220 405 265 430 L265 500 L175 500Z" fill="#13263d"/>
+<!-- man sitting up -->
+<g fill="#02070e">
+<circle cx="245" cy="395" r="30"/>
+<path d="M215 425 Q245 436 275 425 L295 445 L300 505 L205 505 L208 445Z"/>
+<path d="M285 455 L335 470 L330 484 L280 474Z"/>
+</g>
+<!-- blanket over legs -->
+<path d="M200 495 Q380 470 560 500 L560 545 L200 545Z" fill="#1a2e47"/>
+<path d="M320 450 L360 440 L400 450 L400 478 L360 468 L320 478Z" fill="#f4efe6"/><line x1="360" y1="440" x2="360" y2="468" stroke="#b9842f" stroke-width="2"/>
+<rect x="0" y="600" width="600" height="2" fill="#d29b45" fill-opacity=".5"/><rect x="0" y="602" width="600" height="118" fill="#020810"/>
+</svg>

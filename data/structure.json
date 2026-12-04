@@ -1,0 +1,3022 @@
+{
+ "months": [
+  {
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "phase": "I — KNOW YOURSELF",
+   "questions": [
+    "Who am I at my core — as a father and a leader?",
+    "What values do I actually live by, not just claim to hold?",
+    "How does my identity as a father shape my identity as a leader — and vice versa?",
+    "What masks do I wear at work or at home, and what would happen if I dropped them?",
+    "What kind of man did I need as a role model — and am I becoming that man?"
+   ]
+  },
+  {
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "phase": "I — KNOW YOURSELF",
+   "questions": [
+    "What do I believe, and what guides my decisions?",
+    "Which of my beliefs actually serve me — and which quietly hold me back?",
+    "What would a Stoic father do in the situations that frustrate me most?",
+    "Am I chasing growth or running from discomfort — and does it matter?",
+    "What mental model do I default to under pressure, and is it still useful?"
+   ]
+  },
+  {
+   "month": "March",
+   "chapter": "Health & Energy",
+   "phase": "I — KNOW YOURSELF",
+   "questions": [
+    "Am I building a body and mind that lasts?",
+    "What would my health look like if I treated it as seriously as my career?",
+    "Which habits are slowly draining me — and which am I too comfortable to change?",
+    "Am I recovering, or just pausing before the next sprint?",
+    "What does my relationship with alcohol, food, and sleep really look like?"
+   ]
+  },
+  {
+   "month": "April",
+   "chapter": "Systems & Order",
+   "phase": "II — MASTER YOURSELF",
+   "questions": []
+  },
+  {
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "phase": "II — MASTER YOURSELF",
+   "questions": []
+  },
+  {
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "phase": "II — MASTER YOURSELF",
+   "questions": []
+  },
+  {
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "phase": "III — LEAD & CONNECT",
+   "questions": []
+  },
+  {
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "phase": "III — LEAD & CONNECT",
+   "questions": []
+  },
+  {
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "phase": "III — LEAD & CONNECT",
+   "questions": []
+  },
+  {
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "phase": "IV — RELEASE & PASS ON",
+   "questions": []
+  },
+  {
+   "month": "November",
+   "chapter": "Change & Transition",
+   "phase": "IV — RELEASE & PASS ON",
+   "questions": []
+  },
+  {
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "phase": "IV — RELEASE & PASS ON",
+   "questions": [
+    "What will remain after me?",
+    "If my life ended today, what would my children remember most?",
+    "Am I building something that outlasts my presence — or just my productivity?",
+    "What is the one thing I want to be remembered for?",
+    "Have I started living the life I want — or am I still waiting for permission?"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Knowing Yourself",
+   "attribute": "Building character"
+  },
+  {
+   "day": 2,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Knowing Yourself",
+   "attribute": "Knowing who you are"
+  },
+  {
+   "day": 3,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Knowing Yourself",
+   "attribute": "Living your values"
+  },
+  {
+   "day": 4,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Knowing Yourself",
+   "attribute": "Being authentic"
+  },
+  {
+   "day": 5,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Knowing Yourself",
+   "attribute": "Acting with integrity"
+  },
+  {
+   "day": 6,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Knowing Yourself",
+   "attribute": "Practicing humility"
+  },
+  {
+   "day": 7,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Knowing Yourself",
+   "attribute": "Telling the truth"
+  },
+  {
+   "day": 8,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Defining Your Stand",
+   "attribute": "Taking responsibility"
+  },
+  {
+   "day": 9,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Defining Your Stand",
+   "attribute": "Practicing self-discipline"
+  },
+  {
+   "day": 10,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Defining Your Stand",
+   "attribute": "Setting personal boundaries"
+  },
+  {
+   "day": 11,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Defining Your Stand",
+   "attribute": "Defining your non-negotiables"
+  },
+  {
+   "day": 12,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Defining Your Stand",
+   "attribute": "Recognizing your blind spots"
+  },
+  {
+   "day": 13,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Defining Your Stand",
+   "attribute": "Letting go of knowing better"
+  },
+  {
+   "day": 14,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Defining Your Stand",
+   "attribute": "Defining success on your terms"
+  },
+  {
+   "day": 15,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Showing Up",
+   "attribute": "Showing up consistently"
+  },
+  {
+   "day": 16,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Showing Up",
+   "attribute": "Acting with courage"
+  },
+  {
+   "day": 17,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Showing Up",
+   "attribute": "Leading by example"
+  },
+  {
+   "day": 18,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Showing Up",
+   "attribute": "Being present"
+  },
+  {
+   "day": 19,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Showing Up",
+   "attribute": "Investing emotionally"
+  },
+  {
+   "day": 20,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Showing Up",
+   "attribute": "Standing by others"
+  },
+  {
+   "day": 21,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Showing Up",
+   "attribute": "Investing in friendships"
+  },
+  {
+   "day": 22,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Filling Your Roles",
+   "attribute": "Loving what you do"
+  },
+  {
+   "day": 23,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Filling Your Roles",
+   "attribute": "Pursuing aspirations"
+  },
+  {
+   "day": 24,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Filling Your Roles",
+   "attribute": "Owning your leader identity"
+  },
+  {
+   "day": 25,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Filling Your Roles",
+   "attribute": "Committing to your parental role"
+  },
+  {
+   "day": 26,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Filling Your Roles",
+   "attribute": "Questioning the breadwinner role"
+  },
+  {
+   "day": 27,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Filling Your Roles",
+   "attribute": "Naming parental inequalities"
+  },
+  {
+   "day": 28,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "Filling Your Roles",
+   "attribute": "Resisting consumerism"
+  },
+  {
+   "day": 29,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "The Full Spectrum",
+   "attribute": "Embracing vulnerability"
+  },
+  {
+   "day": 30,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "The Full Spectrum",
+   "attribute": "Redefining gender daily"
+  },
+  {
+   "day": 31,
+   "phase": "I — KNOW YOURSELF",
+   "month": "January",
+   "chapter": "Identity & Principles",
+   "week": "The Full Spectrum",
+   "attribute": "Embracing the full masculinity spectrum"
+  },
+  {
+   "day": 32,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "First Principles",
+   "attribute": "Taking Ownership of Your Mind"
+  },
+  {
+   "day": 33,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "First Principles",
+   "attribute": "Following your inner compass"
+  },
+  {
+   "day": 34,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "First Principles",
+   "attribute": "Questioning your assumptions"
+  },
+  {
+   "day": 35,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "First Principles",
+   "attribute": "Using mental models"
+  },
+  {
+   "day": 36,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "First Principles",
+   "attribute": "Seeking clarity"
+  },
+  {
+   "day": 37,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "First Principles",
+   "attribute": "Shaping your mindset"
+  },
+  {
+   "day": 38,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "First Principles",
+   "attribute": "Thinking independently"
+  },
+  {
+   "day": 39,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Inner Choice & Character",
+   "attribute": "Choosing happiness"
+  },
+  {
+   "day": 40,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Inner Choice & Character",
+   "attribute": "Developing a personal philosophy"
+  },
+  {
+   "day": 41,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Inner Choice & Character",
+   "attribute": "Choosing your perspective"
+  },
+  {
+   "day": 42,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Inner Choice & Character",
+   "attribute": "Choosing simplicity"
+  },
+  {
+   "day": 43,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Inner Choice & Character",
+   "attribute": "Accepting imperfection"
+  },
+  {
+   "day": 44,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Inner Choice & Character",
+   "attribute": "Extending grace"
+  },
+  {
+   "day": 45,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Inner Choice & Character",
+   "attribute": "Forgiving yourself"
+  },
+  {
+   "day": 46,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Growth & Learning",
+   "attribute": "Growing through fatherhood"
+  },
+  {
+   "day": 47,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Growth & Learning",
+   "attribute": "Trying anyway"
+  },
+  {
+   "day": 48,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Growth & Learning",
+   "attribute": "Believing in potential"
+  },
+  {
+   "day": 49,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Growth & Learning",
+   "attribute": "Learning constantly"
+  },
+  {
+   "day": 50,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Growth & Learning",
+   "attribute": "Investing in knowledge"
+  },
+  {
+   "day": 51,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Growth & Learning",
+   "attribute": "Thinking long-term"
+  },
+  {
+   "day": 52,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Growth & Learning",
+   "attribute": "Challenging limiting beliefs"
+  },
+  {
+   "day": 53,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Strategy & Roles",
+   "attribute": "Thinking strategically"
+  },
+  {
+   "day": 54,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Strategy & Roles",
+   "attribute": "Thinking in systems"
+  },
+  {
+   "day": 55,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Strategy & Roles",
+   "attribute": "Innovating boldly"
+  },
+  {
+   "day": 56,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Strategy & Roles",
+   "attribute": "Letting roles enrich each other"
+  },
+  {
+   "day": 57,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Strategy & Roles",
+   "attribute": "Embracing paradox"
+  },
+  {
+   "day": 58,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Strategy & Roles",
+   "attribute": "Choosing roles that energize"
+  },
+  {
+   "day": 59,
+   "phase": "I — KNOW YOURSELF",
+   "month": "February",
+   "chapter": "Mindset & Worldview",
+   "week": "Strategy & Roles",
+   "attribute": "Examining your career beliefs"
+  },
+  {
+   "day": 60,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "The Body as Base",
+   "attribute": "Fueling your body"
+  },
+  {
+   "day": 61,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "The Body as Base",
+   "attribute": "Protecting your sleep"
+  },
+  {
+   "day": 62,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "The Body as Base",
+   "attribute": "Exercising daily"
+  },
+  {
+   "day": 63,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "The Body as Base",
+   "attribute": "Training for strength"
+  },
+  {
+   "day": 64,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "The Body as Base",
+   "attribute": "Moving naturally"
+  },
+  {
+   "day": 65,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "The Body as Base",
+   "attribute": "Hydrating consciously"
+  },
+  {
+   "day": 66,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "The Body as Base",
+   "attribute": "Getting sunlight"
+  },
+  {
+   "day": 67,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Daily Discipline",
+   "attribute": "Building healthy habits"
+  },
+  {
+   "day": 68,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Daily Discipline",
+   "attribute": "Building a morning routine"
+  },
+  {
+   "day": 69,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Daily Discipline",
+   "attribute": "Practicing physical discipline"
+  },
+  {
+   "day": 70,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Daily Discipline",
+   "attribute": "Practicing cold exposure"
+  },
+  {
+   "day": 71,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Daily Discipline",
+   "attribute": "Practicing breathwork"
+  },
+  {
+   "day": 72,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Daily Discipline",
+   "attribute": "Fasting with intention"
+  },
+  {
+   "day": 73,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Daily Discipline",
+   "attribute": "Winding down intentionally"
+  },
+  {
+   "day": 74,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Energy & Recovery",
+   "attribute": "Managing your energy"
+  },
+  {
+   "day": 75,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Energy & Recovery",
+   "attribute": "Recognizing exhaustion early"
+  },
+  {
+   "day": 76,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Energy & Recovery",
+   "attribute": "Regenerating actively"
+  },
+  {
+   "day": 77,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Energy & Recovery",
+   "attribute": "Detaching from work"
+  },
+  {
+   "day": 78,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Energy & Recovery",
+   "attribute": "Examining alcohol's role"
+  },
+  {
+   "day": 79,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Energy & Recovery",
+   "attribute": "Investing in longevity"
+  },
+  {
+   "day": 80,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Energy & Recovery",
+   "attribute": "Scheduling health check-ups"
+  },
+  {
+   "day": 81,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Mind-Body Awareness",
+   "attribute": "Listening to your body"
+  },
+  {
+   "day": 82,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Mind-Body Awareness",
+   "attribute": "Holding your posture"
+  },
+  {
+   "day": 83,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Mind-Body Awareness",
+   "attribute": "Nurturing mental health"
+  },
+  {
+   "day": 84,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Mind-Body Awareness",
+   "attribute": "Understanding your stress response"
+  },
+  {
+   "day": 85,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Mind-Body Awareness",
+   "attribute": "Managing screen time"
+  },
+  {
+   "day": 86,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Mind-Body Awareness",
+   "attribute": "Spending time in nature"
+  },
+  {
+   "day": 87,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Mind-Body Awareness",
+   "attribute": "Modeling health"
+  },
+  {
+   "day": 88,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Rituals & Reflection",
+   "attribute": "Teaching health to your children"
+  },
+  {
+   "day": 89,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Rituals & Reflection",
+   "attribute": "Practicing negative visualization"
+  },
+  {
+   "day": 90,
+   "phase": "I — KNOW YOURSELF",
+   "month": "March",
+   "chapter": "Health & Energy",
+   "week": "Rituals & Reflection",
+   "attribute": "Practicing ritual"
+  },
+  {
+   "day": 91,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Structure First",
+   "attribute": "Building routines"
+  },
+  {
+   "day": 92,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Structure First",
+   "attribute": "Setting clear goals"
+  },
+  {
+   "day": 93,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Structure First",
+   "attribute": "Managing your time"
+  },
+  {
+   "day": 94,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Structure First",
+   "attribute": "Prioritizing ruthlessly"
+  },
+  {
+   "day": 95,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Structure First",
+   "attribute": "Planning ahead"
+  },
+  {
+   "day": 96,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Structure First",
+   "attribute": "Executing on plans"
+  },
+  {
+   "day": 97,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Structure First",
+   "attribute": "Designing workflows"
+  },
+  {
+   "day": 98,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Execution & Focus",
+   "attribute": "Focusing deeply"
+  },
+  {
+   "day": 99,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Execution & Focus",
+   "attribute": "Protecting your deep work time"
+  },
+  {
+   "day": 100,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Execution & Focus",
+   "attribute": "Beating procrastination"
+  },
+  {
+   "day": 101,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Execution & Focus",
+   "attribute": "Building buffer time"
+  },
+  {
+   "day": 102,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Execution & Focus",
+   "attribute": "Owning your Monday mornings"
+  },
+  {
+   "day": 103,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Execution & Focus",
+   "attribute": "Using checklists"
+  },
+  {
+   "day": 104,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Execution & Focus",
+   "attribute": "Preparing properly"
+  },
+  {
+   "day": 105,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Balance & Boundaries",
+   "attribute": "Balancing work and life"
+  },
+  {
+   "day": 106,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Balance & Boundaries",
+   "attribute": "Creating family systems"
+  },
+  {
+   "day": 107,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Balance & Boundaries",
+   "attribute": "Balancing freedom and control"
+  },
+  {
+   "day": 108,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Balance & Boundaries",
+   "attribute": "Traveling without stress"
+  },
+  {
+   "day": 109,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Balance & Boundaries",
+   "attribute": "Auditing your obligations"
+  },
+  {
+   "day": 110,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Balance & Boundaries",
+   "attribute": "Designing decision frameworks"
+  },
+  {
+   "day": 111,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Balance & Boundaries",
+   "attribute": "Honoring your parental leave"
+  },
+  {
+   "day": 112,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Refinement & Simplification",
+   "attribute": "Rejecting the ideal-worker myth"
+  },
+  {
+   "day": 113,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Refinement & Simplification",
+   "attribute": "Decluttering regularly"
+  },
+  {
+   "day": 114,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Refinement & Simplification",
+   "attribute": "Reviewing regularly"
+  },
+  {
+   "day": 115,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Refinement & Simplification",
+   "attribute": "Simplifying systems"
+  },
+  {
+   "day": 116,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Refinement & Simplification",
+   "attribute": "Documenting your processes"
+  },
+  {
+   "day": 117,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Refinement & Simplification",
+   "attribute": "Automating the repetitive"
+  },
+  {
+   "day": 118,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Refinement & Simplification",
+   "attribute": "Saying no to good opportunities"
+  },
+  {
+   "day": 119,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Wisdom",
+   "attribute": "Practicing wu wei"
+  },
+  {
+   "day": 120,
+   "phase": "II — MASTER YOURSELF",
+   "month": "April",
+   "chapter": "Systems & Order",
+   "week": "Wisdom",
+   "attribute": "Practicing phronesis"
+  },
+  {
+   "day": 121,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Naming What You Feel",
+   "attribute": "Practicing self-awareness"
+  },
+  {
+   "day": 122,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Naming What You Feel",
+   "attribute": "Regulating emotions"
+  },
+  {
+   "day": 123,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Naming What You Feel",
+   "attribute": "Working with anger"
+  },
+  {
+   "day": 124,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Naming What You Feel",
+   "attribute": "Expressing emotions constructively"
+  },
+  {
+   "day": 125,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Naming What You Feel",
+   "attribute": "Facing fear"
+  },
+  {
+   "day": 126,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Naming What You Feel",
+   "attribute": "Allowing joy"
+  },
+  {
+   "day": 127,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Naming What You Feel",
+   "attribute": "Sitting with sadness"
+  },
+  {
+   "day": 128,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Emotional Regulation",
+   "attribute": "Cultivating patience"
+  },
+  {
+   "day": 129,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Emotional Regulation",
+   "attribute": "Managing the ego"
+  },
+  {
+   "day": 130,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Emotional Regulation",
+   "attribute": "Balancing logic and feeling"
+  },
+  {
+   "day": 131,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Emotional Regulation",
+   "attribute": "Building emotional vocabulary"
+  },
+  {
+   "day": 132,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Emotional Regulation",
+   "attribute": "Breaking the overthinking loop"
+  },
+  {
+   "day": 133,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Emotional Regulation",
+   "attribute": "Working with stress"
+  },
+  {
+   "day": 134,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Emotional Regulation",
+   "attribute": "Practicing self-mastery"
+  },
+  {
+   "day": 135,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Inner Mastery",
+   "attribute": "Cultivating emotional courage"
+  },
+  {
+   "day": 136,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Inner Mastery",
+   "attribute": "Setting emotional boundaries"
+  },
+  {
+   "day": 137,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Inner Mastery",
+   "attribute": "Practicing emotional repair"
+  },
+  {
+   "day": 138,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Inner Mastery",
+   "attribute": "Processing shame"
+  },
+  {
+   "day": 139,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Inner Mastery",
+   "attribute": "Practicing ahimsa"
+  },
+  {
+   "day": 140,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Inner Mastery",
+   "attribute": "Practicing equanimity"
+  },
+  {
+   "day": 141,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Inner Mastery",
+   "attribute": "Integrating the shadow"
+  },
+  {
+   "day": 142,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Meaning & Paradox",
+   "attribute": "Practicing non-attachment"
+  },
+  {
+   "day": 143,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Meaning & Paradox",
+   "attribute": "Walking the middle way"
+  },
+  {
+   "day": 144,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Meaning & Paradox",
+   "attribute": "Understanding the inner child"
+  },
+  {
+   "day": 145,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Meaning & Paradox",
+   "attribute": "Choosing meaning"
+  },
+  {
+   "day": 146,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Meaning & Paradox",
+   "attribute": "Processing disappointment"
+  },
+  {
+   "day": 147,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Meaning & Paradox",
+   "attribute": "Sitting with ambivalence"
+  },
+  {
+   "day": 148,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "Meaning & Paradox",
+   "attribute": "Embodying virtue, not just knowing it"
+  },
+  {
+   "day": 149,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "The Unresolvable",
+   "attribute": "Processing grief"
+  },
+  {
+   "day": 150,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "The Unresolvable",
+   "attribute": "Honoring your emotional history"
+  },
+  {
+   "day": 151,
+   "phase": "II — MASTER YOURSELF",
+   "month": "May",
+   "chapter": "Emotions & Clarity",
+   "week": "The Unresolvable",
+   "attribute": "Sitting with the unresolvable"
+  },
+  {
+   "day": 152,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Calm Before the Storm",
+   "attribute": "Drawing on inner strength"
+  },
+  {
+   "day": 153,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Calm Before the Storm",
+   "attribute": "Staying inwardly calm"
+  },
+  {
+   "day": 154,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Calm Before the Storm",
+   "attribute": "Holding composure"
+  },
+  {
+   "day": 155,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Calm Before the Storm",
+   "attribute": "Breathing under stress"
+  },
+  {
+   "day": 156,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Calm Before the Storm",
+   "attribute": "Protecting your energy"
+  },
+  {
+   "day": 157,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Calm Before the Storm",
+   "attribute": "Sitting with discomfort"
+  },
+  {
+   "day": 158,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Calm Before the Storm",
+   "attribute": "Slowing down"
+  },
+  {
+   "day": 159,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Under Pressure",
+   "attribute": "Managing crisis well"
+  },
+  {
+   "day": 160,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Under Pressure",
+   "attribute": "Adapting under pressure"
+  },
+  {
+   "day": 161,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Under Pressure",
+   "attribute": "Learning from failure"
+  },
+  {
+   "day": 162,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Under Pressure",
+   "attribute": "Creating safe failure"
+  },
+  {
+   "day": 163,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Under Pressure",
+   "attribute": "Letting go of perfection"
+  },
+  {
+   "day": 164,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Under Pressure",
+   "attribute": "Leading through uncertainty"
+  },
+  {
+   "day": 165,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Under Pressure",
+   "attribute": "Choosing your battles"
+  },
+  {
+   "day": 166,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Recovery & Release",
+   "attribute": "Resetting after setback"
+  },
+  {
+   "day": 167,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Recovery & Release",
+   "attribute": "Practicing acceptance"
+  },
+  {
+   "day": 168,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Recovery & Release",
+   "attribute": "Finding strength in adversity"
+  },
+  {
+   "day": 169,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Recovery & Release",
+   "attribute": "Recognizing depletion"
+  },
+  {
+   "day": 170,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Recovery & Release",
+   "attribute": "Asking for help"
+  },
+  {
+   "day": 171,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Recovery & Release",
+   "attribute": "Reframing the narrative"
+  },
+  {
+   "day": 172,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Recovery & Release",
+   "attribute": "Trusting the process"
+  },
+  {
+   "day": 173,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Resilience as Practice",
+   "attribute": "Practising beginner's mind"
+  },
+  {
+   "day": 174,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Resilience as Practice",
+   "attribute": "Pursuing the examined life"
+  },
+  {
+   "day": 175,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Resilience as Practice",
+   "attribute": "Practising right livelihood"
+  },
+  {
+   "day": 176,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Resilience as Practice",
+   "attribute": "Standing in truth under pressure"
+  },
+  {
+   "day": 177,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Resilience as Practice",
+   "attribute": "Finding humor in hardship"
+  },
+  {
+   "day": 178,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Resilience as Practice",
+   "attribute": "Staying resilient as a father"
+  },
+  {
+   "day": 179,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Resilience as Practice",
+   "attribute": "Modeling resilience for your children"
+  },
+  {
+   "day": 180,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Conviction & Contradiction",
+   "attribute": "Tolerating contradiction"
+  },
+  {
+   "day": 181,
+   "phase": "II — MASTER YOURSELF",
+   "month": "June",
+   "chapter": "Resilience & Composure",
+   "week": "Conviction & Contradiction",
+   "attribute": "Communicating with conviction"
+  },
+  {
+   "day": 182,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication Essentials",
+   "attribute": "Listening actively"
+  },
+  {
+   "day": 183,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication Essentials",
+   "attribute": "Asking better questions"
+  },
+  {
+   "day": 184,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication Essentials",
+   "attribute": "Giving feedback"
+  },
+  {
+   "day": 185,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication Essentials",
+   "attribute": "Receiving feedback"
+  },
+  {
+   "day": 186,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication Essentials",
+   "attribute": "Resolving conflict"
+  },
+  {
+   "day": 187,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication Essentials",
+   "attribute": "Telling stories well"
+  },
+  {
+   "day": 188,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication Essentials",
+   "attribute": "Reading nonverbal cues"
+  },
+  {
+   "day": 189,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Speaking & Asserting",
+   "attribute": "Speaking with clarity"
+  },
+  {
+   "day": 190,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Speaking & Asserting",
+   "attribute": "Having hard conversations"
+  },
+  {
+   "day": 191,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Speaking & Asserting",
+   "attribute": "Speaking up to leadership"
+  },
+  {
+   "day": 192,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Speaking & Asserting",
+   "attribute": "Communicating across generations"
+  },
+  {
+   "day": 193,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Speaking & Asserting",
+   "attribute": "Being assertive"
+  },
+  {
+   "day": 194,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Speaking & Asserting",
+   "attribute": "Apologizing well"
+  },
+  {
+   "day": 195,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Speaking & Asserting",
+   "attribute": "Refusing the complaining culture"
+  },
+  {
+   "day": 196,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Precision & Timing",
+   "attribute": "Choosing your timing"
+  },
+  {
+   "day": 197,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Precision & Timing",
+   "attribute": "Setting the right tone"
+  },
+  {
+   "day": 198,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Precision & Timing",
+   "attribute": "Pausing before responding"
+  },
+  {
+   "day": 199,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Precision & Timing",
+   "attribute": "Summarizing what you heard"
+  },
+  {
+   "day": 200,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Precision & Timing",
+   "attribute": "Using silence"
+  },
+  {
+   "day": 201,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Precision & Timing",
+   "attribute": "Holding eye contact"
+  },
+  {
+   "day": 202,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Precision & Timing",
+   "attribute": "Speaking honestly"
+  },
+  {
+   "day": 203,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication & Meaning",
+   "attribute": "Managing communication overload"
+  },
+  {
+   "day": 204,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication & Meaning",
+   "attribute": "Examining how you talk about leadership"
+  },
+  {
+   "day": 205,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication & Meaning",
+   "attribute": "Adapting your communication style"
+  },
+  {
+   "day": 206,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication & Meaning",
+   "attribute": "Naming the elephant in the room"
+  },
+  {
+   "day": 207,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication & Meaning",
+   "attribute": "Seeing interbeing"
+  },
+  {
+   "day": 208,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication & Meaning",
+   "attribute": "Leading from the heart"
+  },
+  {
+   "day": 209,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Communication & Meaning",
+   "attribute": "Serving without status"
+  },
+  {
+   "day": 210,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Radical Connection",
+   "attribute": "Loving sacrificially"
+  },
+  {
+   "day": 211,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Radical Connection",
+   "attribute": "Welcoming the outsider"
+  },
+  {
+   "day": 212,
+   "phase": "III — LEAD & CONNECT",
+   "month": "July",
+   "chapter": "Communication & Understanding",
+   "week": "Radical Connection",
+   "attribute": "Forgiving the unforgivable"
+  },
+  {
+   "day": 213,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Empathy in Action",
+   "attribute": "Practicing empathy"
+  },
+  {
+   "day": 214,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Empathy in Action",
+   "attribute": "Using humor"
+  },
+  {
+   "day": 215,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Empathy in Action",
+   "attribute": "Showing vulnerability"
+  },
+  {
+   "day": 216,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Empathy in Action",
+   "attribute": "Celebrating others"
+  },
+  {
+   "day": 217,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Empathy in Action",
+   "attribute": "Reading relational dynamics"
+  },
+  {
+   "day": 218,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Empathy in Action",
+   "attribute": "Staying emotionally available"
+  },
+  {
+   "day": 219,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Empathy in Action",
+   "attribute": "Holding space for others"
+  },
+  {
+   "day": 220,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Building Connection",
+   "attribute": "Building trust"
+  },
+  {
+   "day": 221,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Building Connection",
+   "attribute": "Prioritizing family"
+  },
+  {
+   "day": 222,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Building Connection",
+   "attribute": "Loving actively"
+  },
+  {
+   "day": 223,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Building Connection",
+   "attribute": "Bringing imagination to relationships"
+  },
+  {
+   "day": 224,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Building Connection",
+   "attribute": "Creating shared rituals"
+  },
+  {
+   "day": 225,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Building Connection",
+   "attribute": "Doing small consistent acts"
+  },
+  {
+   "day": 226,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Building Connection",
+   "attribute": "Setting relational boundaries"
+  },
+  {
+   "day": 227,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Collaborative Leadership",
+   "attribute": "Collaborating openly"
+  },
+  {
+   "day": 228,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Collaborative Leadership",
+   "attribute": "Facilitating group energy"
+  },
+  {
+   "day": 229,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Collaborative Leadership",
+   "attribute": "Showing warmth as a leader"
+  },
+  {
+   "day": 230,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Collaborative Leadership",
+   "attribute": "Honoring reciprocity"
+  },
+  {
+   "day": 231,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Collaborative Leadership",
+   "attribute": "Practising strictness with love"
+  },
+  {
+   "day": 232,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Collaborative Leadership",
+   "attribute": "Welcoming the returning prodigal"
+  },
+  {
+   "day": 233,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Collaborative Leadership",
+   "attribute": "Responding to hostility with dignity"
+  },
+  {
+   "day": 234,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Commitment & Purpose",
+   "attribute": "Building across difference"
+  },
+  {
+   "day": 235,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Commitment & Purpose",
+   "attribute": "Committing for the long haul"
+  },
+  {
+   "day": 236,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Commitment & Purpose",
+   "attribute": "Choosing the larger purpose"
+  },
+  {
+   "day": 237,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Commitment & Purpose",
+   "attribute": "Holding your ground"
+  },
+  {
+   "day": 238,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Commitment & Purpose",
+   "attribute": "Mastering your craft deliberately"
+  },
+  {
+   "day": 239,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Commitment & Purpose",
+   "attribute": "Seeking the common good"
+  },
+  {
+   "day": 240,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Commitment & Purpose",
+   "attribute": "Practicing radical acceptance of others"
+  },
+  {
+   "day": 241,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Repair & Renewal",
+   "attribute": "Choosing reconciliation"
+  },
+  {
+   "day": 242,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Repair & Renewal",
+   "attribute": "Repairing broken trust"
+  },
+  {
+   "day": 243,
+   "phase": "III — LEAD & CONNECT",
+   "month": "August",
+   "chapter": "Empathy & Connection",
+   "week": "Repair & Renewal",
+   "attribute": "Mentoring across difference"
+  },
+  {
+   "day": 244,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Servant Leadership",
+   "attribute": "Leading as a servant"
+  },
+  {
+   "day": 245,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Servant Leadership",
+   "attribute": "Coaching instead of directing"
+  },
+  {
+   "day": 246,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Servant Leadership",
+   "attribute": "Earning authority"
+  },
+  {
+   "day": 247,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Servant Leadership",
+   "attribute": "Building influence"
+  },
+  {
+   "day": 248,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Servant Leadership",
+   "attribute": "Making clear decisions"
+  },
+  {
+   "day": 249,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Servant Leadership",
+   "attribute": "Inspiring through vision"
+  },
+  {
+   "day": 250,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Servant Leadership",
+   "attribute": "Mentoring and developing"
+  },
+  {
+   "day": 251,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Leading with Awareness",
+   "attribute": "Motivating others"
+  },
+  {
+   "day": 252,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Leading with Awareness",
+   "attribute": "Giving autonomy with accountability"
+  },
+  {
+   "day": 253,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Leading with Awareness",
+   "attribute": "Leading with cultural awareness"
+  },
+  {
+   "day": 254,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Leading with Awareness",
+   "attribute": "Reading your team's energy"
+  },
+  {
+   "day": 255,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Leading with Awareness",
+   "attribute": "Setting boundaries as a leader"
+  },
+  {
+   "day": 256,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Leading with Awareness",
+   "attribute": "Using firmness with care"
+  },
+  {
+   "day": 257,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Leading with Awareness",
+   "attribute": "Spotting narcissistic patterns"
+  },
+  {
+   "day": 258,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Using Power Wisely",
+   "attribute": "Distinguishing pressure from challenge"
+  },
+  {
+   "day": 259,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Using Power Wisely",
+   "attribute": "Admitting mistakes as a leader"
+  },
+  {
+   "day": 260,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Using Power Wisely",
+   "attribute": "Caring genuinely"
+  },
+  {
+   "day": 261,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Using Power Wisely",
+   "attribute": "Defining yourself by what you give"
+  },
+  {
+   "day": 262,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Using Power Wisely",
+   "attribute": "Making unpopular decisions"
+  },
+  {
+   "day": 263,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Using Power Wisely",
+   "attribute": "Building psychological safety"
+  },
+  {
+   "day": 264,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Using Power Wisely",
+   "attribute": "Protecting your team"
+  },
+  {
+   "day": 265,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Your Leadership Signature",
+   "attribute": "Building teamwork"
+  },
+  {
+   "day": 266,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Your Leadership Signature",
+   "attribute": "Sharing credit"
+  },
+  {
+   "day": 267,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Your Leadership Signature",
+   "attribute": "Leading with confidence"
+  },
+  {
+   "day": 268,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Your Leadership Signature",
+   "attribute": "Leading transformationally"
+  },
+  {
+   "day": 269,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Your Leadership Signature",
+   "attribute": "Recognizing your leadership shadow"
+  },
+  {
+   "day": 270,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Your Leadership Signature",
+   "attribute": "Leading in crisis"
+  },
+  {
+   "day": 271,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Your Leadership Signature",
+   "attribute": "Exercising power daily"
+  },
+  {
+   "day": 272,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Father & Leader",
+   "attribute": "Balancing ambition with fatherhood"
+  },
+  {
+   "day": 273,
+   "phase": "III — LEAD & CONNECT",
+   "month": "September",
+   "chapter": "Leadership & Service",
+   "week": "Father & Leader",
+   "attribute": "Choosing your parenting leadership style"
+  },
+  {
+   "day": 274,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "The Art of Delegation",
+   "attribute": "Delegating well"
+  },
+  {
+   "day": 275,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "The Art of Delegation",
+   "attribute": "Empowering others"
+  },
+  {
+   "day": 276,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "The Art of Delegation",
+   "attribute": "Defining what done looks like"
+  },
+  {
+   "day": 277,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "The Art of Delegation",
+   "attribute": "Delegating to your children"
+  },
+  {
+   "day": 278,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "The Art of Delegation",
+   "attribute": "Explaining clearly"
+  },
+  {
+   "day": 279,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "The Art of Delegation",
+   "attribute": "Communicating expectations clearly"
+  },
+  {
+   "day": 280,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "The Art of Delegation",
+   "attribute": "Setting others up for success"
+  },
+  {
+   "day": 281,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Releasing Control",
+   "attribute": "Letting others make mistakes"
+  },
+  {
+   "day": 282,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Releasing Control",
+   "attribute": "Saying no"
+  },
+  {
+   "day": 283,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Releasing Control",
+   "attribute": "Believing in others"
+  },
+  {
+   "day": 284,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Releasing Control",
+   "attribute": "Trusting your judgment"
+  },
+  {
+   "day": 285,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Releasing Control",
+   "attribute": "Naming maternal gatekeeping"
+  },
+  {
+   "day": 286,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Releasing Control",
+   "attribute": "Knowing when to intervene"
+  },
+  {
+   "day": 287,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Releasing Control",
+   "attribute": "Creating accountability without control"
+  },
+  {
+   "day": 288,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Supporting Growth",
+   "attribute": "Prioritizing others' growth"
+  },
+  {
+   "day": 289,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Supporting Growth",
+   "attribute": "Building succession thinking"
+  },
+  {
+   "day": 290,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Supporting Growth",
+   "attribute": "Accepting imperfect outcomes"
+  },
+  {
+   "day": 291,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Supporting Growth",
+   "attribute": "Celebrating independent success"
+  },
+  {
+   "day": 292,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Supporting Growth",
+   "attribute": "Checking progress"
+  },
+  {
+   "day": 293,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Supporting Growth",
+   "attribute": "Mentoring your replacement"
+  },
+  {
+   "day": 294,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Supporting Growth",
+   "attribute": "Trusting without verifying"
+  },
+  {
+   "day": 295,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Identity, Purpose & Belonging",
+   "attribute": "Signaling care openly"
+  },
+  {
+   "day": 296,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Identity, Purpose & Belonging",
+   "attribute": "Embodying modern masculinity"
+  },
+  {
+   "day": 297,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Identity, Purpose & Belonging",
+   "attribute": "Confronting gender bias"
+  },
+  {
+   "day": 298,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Identity, Purpose & Belonging",
+   "attribute": "Releasing your children"
+  },
+  {
+   "day": 299,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Identity, Purpose & Belonging",
+   "attribute": "Living your ikigai"
+  },
+  {
+   "day": 300,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Identity, Purpose & Belonging",
+   "attribute": "Cultivating your moai"
+  },
+  {
+   "day": 301,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Identity, Purpose & Belonging",
+   "attribute": "Flowing with change"
+  },
+  {
+   "day": 302,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Sacred Practice",
+   "attribute": "Belonging to something larger"
+  },
+  {
+   "day": 303,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Sacred Practice",
+   "attribute": "Wasting no time"
+  },
+  {
+   "day": 304,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "October",
+   "chapter": "Delegation & Trust",
+   "week": "Sacred Practice",
+   "attribute": "Practicing self-purification"
+  },
+  {
+   "day": 305,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Facing Change",
+   "attribute": "Accepting impermanence"
+  },
+  {
+   "day": 306,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Facing Change",
+   "attribute": "Navigating life transitions"
+  },
+  {
+   "day": 307,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Facing Change",
+   "attribute": "Taking meaningful risks"
+  },
+  {
+   "day": 308,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Facing Change",
+   "attribute": "Creating safety in change"
+  },
+  {
+   "day": 309,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Facing Change",
+   "attribute": "Navigating career transitions"
+  },
+  {
+   "day": 310,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Facing Change",
+   "attribute": "Growing through uncertainty"
+  },
+  {
+   "day": 311,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Facing Change",
+   "attribute": "Leaving the comfort zone"
+  },
+  {
+   "day": 312,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Letting Go Gracefully",
+   "attribute": "Letting others become independent"
+  },
+  {
+   "day": 313,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Letting Go Gracefully",
+   "attribute": "Shifting perspective"
+  },
+  {
+   "day": 314,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Letting Go Gracefully",
+   "attribute": "Transforming yourself"
+  },
+  {
+   "day": 315,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Letting Go Gracefully",
+   "attribute": "Starting over without shame"
+  },
+  {
+   "day": 316,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Letting Go Gracefully",
+   "attribute": "Distinguishing acceptance from resignation"
+  },
+  {
+   "day": 317,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Letting Go Gracefully",
+   "attribute": "Mourning what's ending"
+  },
+  {
+   "day": 318,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Letting Go Gracefully",
+   "attribute": "Loosening your grip"
+  },
+  {
+   "day": 319,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Endings & Beginnings",
+   "attribute": "Bridging generations"
+  },
+  {
+   "day": 320,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Endings & Beginnings",
+   "attribute": "Welcoming what's beginning"
+  },
+  {
+   "day": 321,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Endings & Beginnings",
+   "attribute": "Reading the season of life"
+  },
+  {
+   "day": 322,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Endings & Beginnings",
+   "attribute": "Saying goodbye well"
+  },
+  {
+   "day": 323,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Endings & Beginnings",
+   "attribute": "Reinventing yourself after loss"
+  },
+  {
+   "day": 324,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Endings & Beginnings",
+   "attribute": "Honoring what you survived"
+  },
+  {
+   "day": 325,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Endings & Beginnings",
+   "attribute": "Preparing your children for change"
+  },
+  {
+   "day": 326,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Renewal & Forward",
+   "attribute": "Breaking masculine expectations"
+  },
+  {
+   "day": 327,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Renewal & Forward",
+   "attribute": "Honoring milestones"
+  },
+  {
+   "day": 328,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Renewal & Forward",
+   "attribute": "Reframing setbacks as turns"
+  },
+  {
+   "day": 329,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Renewal & Forward",
+   "attribute": "Sitting in the in-between"
+  },
+  {
+   "day": 330,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Renewal & Forward",
+   "attribute": "Renewing commitments"
+  },
+  {
+   "day": 331,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Renewal & Forward",
+   "attribute": "Finding meaning in disruption"
+  },
+  {
+   "day": 332,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Renewal & Forward",
+   "attribute": "Leaving a role with grace"
+  },
+  {
+   "day": 333,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Moving On",
+   "attribute": "Outgrowing old habits"
+  },
+  {
+   "day": 334,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "November",
+   "chapter": "Change & Transition",
+   "week": "Moving On",
+   "attribute": "Teaching your children to adapt"
+  },
+  {
+   "day": 335,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Facing Mortality",
+   "attribute": "Confronting your mortality"
+  },
+  {
+   "day": 336,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Facing Mortality",
+   "attribute": "Letting mortality sharpen today"
+  },
+  {
+   "day": 337,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Facing Mortality",
+   "attribute": "Living with purpose"
+  },
+  {
+   "day": 338,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Facing Mortality",
+   "attribute": "Leaving a legacy"
+  },
+  {
+   "day": 339,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Facing Mortality",
+   "attribute": "Leaving a father's imprint"
+  },
+  {
+   "day": 340,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Facing Mortality",
+   "attribute": "Planting trees you will never sit under"
+  },
+  {
+   "day": 341,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Facing Mortality",
+   "attribute": "Finding peace with the unfinished"
+  },
+  {
+   "day": 342,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Passing It On",
+   "attribute": "Teaching what matters"
+  },
+  {
+   "day": 343,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Passing It On",
+   "attribute": "Listening to the elders"
+  },
+  {
+   "day": 344,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Passing It On",
+   "attribute": "Telling your story"
+  },
+  {
+   "day": 345,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Passing It On",
+   "attribute": "Writing things down"
+  },
+  {
+   "day": 346,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Passing It On",
+   "attribute": "Giving generously"
+  },
+  {
+   "day": 347,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Passing It On",
+   "attribute": "Practicing gratitude"
+  },
+  {
+   "day": 348,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Passing It On",
+   "attribute": "Building institutions, not just projects"
+  },
+  {
+   "day": 349,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Presence & Gratitude",
+   "attribute": "Practicing presence with loved ones"
+  },
+  {
+   "day": 350,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Presence & Gratitude",
+   "attribute": "Remembering those who shaped you"
+  },
+  {
+   "day": 351,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Presence & Gratitude",
+   "attribute": "Reflecting on your life"
+  },
+  {
+   "day": 352,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Presence & Gratitude",
+   "attribute": "Being remembered as a good person"
+  },
+  {
+   "day": 353,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Presence & Gratitude",
+   "attribute": "Building traditions"
+  },
+  {
+   "day": 354,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Presence & Gratitude",
+   "attribute": "Creating a family mission"
+  },
+  {
+   "day": 355,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Presence & Gratitude",
+   "attribute": "Practicing stewardship"
+  },
+  {
+   "day": 356,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Living Philosophy",
+   "attribute": "Embodying amor fati deeply"
+  },
+  {
+   "day": 357,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Living Philosophy",
+   "attribute": "Cultivating metta for all"
+  },
+  {
+   "day": 358,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Living Philosophy",
+   "attribute": "Living according to your nature"
+  },
+  {
+   "day": 359,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Living Philosophy",
+   "attribute": "Making peace with imperfection in legacy"
+  },
+  {
+   "day": 360,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Living Philosophy",
+   "attribute": "Accepting the limits of your influence"
+  },
+  {
+   "day": 361,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Living Philosophy",
+   "attribute": "Leaving room for mystery"
+  },
+  {
+   "day": 362,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "Living Philosophy",
+   "attribute": "Saying what needs to be said"
+  },
+  {
+   "day": 363,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "The Final Act",
+   "attribute": "Living without regret"
+  },
+  {
+   "day": 364,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "The Final Act",
+   "attribute": "Choosing what you pay attention to"
+  },
+  {
+   "day": 365,
+   "phase": "IV — RELEASE & PASS ON",
+   "month": "December",
+   "chapter": "Legacy & Continuity",
+   "week": "The Final Act",
+   "attribute": "Ending with intention"
+  }
+ ]
+}
