@@ -476,10 +476,10 @@ const phaseOf = (month) => PHASES.find((x) => x.months.includes(month));
 const dayLink = (n, month) => (published.has(n) ? dayUrl(n) : `${monthUrl(month)}#day-${n}`);
 
 const INTRO = [
-  { id: 'why', title: 'Why should you read this book?', short: 'Work and family are not two competing worlds.', img: 'office', alt: 'A man reading in his office at dusk' },
-  { id: 'learn', title: 'What will you learn?', short: 'Three questions that run through the whole year.', img: 'home', alt: 'A father reading on the floor while his child plays' },
-  { id: 'use', title: 'How should you use this book?', short: 'One page, three minutes, morning or evening.', img: 'bed', alt: 'A man reading in bed by lamplight' },
-  { id: 'grow', title: 'How will it help you grow?', short: 'From inside, to outside, and back within.', img: null },
+  { id: 'why', title: 'Why Should You Read This Book?', short: 'Work and family are not two competing worlds.', img: 'office', alt: 'A man reading in his office at dusk' },
+  { id: 'learn', title: 'What Will You Learn From This Book?', short: 'Three questions that run through the whole year.', img: 'home', alt: 'A father reading on the floor while his child plays' },
+  { id: 'use', title: 'How Should You Use This Book?', short: 'One page, three minutes, morning or evening.', img: 'bed', alt: 'A man reading in bed by lamplight' },
+  { id: 'grow', title: 'How Will This Book Help You Grow?', short: 'From inside, to outside, and back within.', img: null },
 ];
 const imgSrc = (img) => (img === 'cover' ? '/img/cover-800.jpg' : `/img/scenes/${img}.svg`);
 
