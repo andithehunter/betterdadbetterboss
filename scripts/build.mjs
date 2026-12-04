@@ -495,7 +495,7 @@ const monthSlug = (m) => m.toLowerCase();
 const monthUrl = (m) => `/year/${monthSlug(m)}`;
 const published = new Map(days.map((d) => [d.day, d]));
 const phaseOf = (month) => PHASES.find((x) => x.months.includes(month));
-const dayLink = (n, month) => (published.has(n) ? dayUrl(n) : `${monthUrl(month)}#day-${n}`);
+const dayLink = (n) => dayUrl(n);
 
 const INTRO = [
   { id: 'why', title: 'Why Should You Read This Book?', short: 'Work and family are not two competing worlds.', img: 'why', alt: 'A crack between work and family, welded into one strong seam' },
@@ -658,6 +658,24 @@ function contentsPage() {
   return layout({ title: 'Contents', path: '/contents', body, bodyClass: 'page-light' });
 }
 
+
+function comingSoonPage(d) {
+  const body = `
+<article class="day">
+  <header class="day-head">
+    <div class="wrap">
+      ${headerLine(d)}
+      <h1>Coming soon</h1>
+    </div>
+  </header>
+  <div class="day-body wrap">
+    <p>This page is not online yet. A new page appears every day.</p>
+    <p><a class="btn" href="${TODAY_URL || '/'}">Read today’s page</a> <a class="btn btn-ghost" href="/search">Back to search</a></p>
+  </div>
+</article>`;
+  return layout({ title: `Day ${d.day}: Coming soon`, path: dayUrl(d.day), body, bodyClass: 'page-day', extraHead: '<meta name="robots" content="noindex">' });
+}
+
 function searchPage() {
   const body = `
 <header class="month-head"><div class="wrap"><p class="eyebrow">Search</p><h1 class="h-intro">Find a topic</h1><p class="month-chapter">Joy, anger, sleep, trust, letting go… English or German.</p></div></header>
@@ -694,6 +712,7 @@ cpSync(join(ROOT, 'static'), OUT, { recursive: true });
 
 write('index.html', homePage());
 days.forEach((d, i) => write(`days/${slug(d.day)}.html`, dayPage(d, days[i - 1], days[i + 1])));
+book.days.filter((d) => !published.has(d.day)).forEach((d) => write(`days/${slug(d.day)}.html`, comingSoonPage(d)));
 write('archive.html', archivePage());
 write('introduction.html', introIndexPage());
 INTRO.forEach((x, i) => write(`introduction/${x.id}.html`, introSectionPage(x, i)));

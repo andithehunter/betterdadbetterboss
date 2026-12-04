@@ -50,15 +50,10 @@
       .filter(function (h) { return h.s > 0; })
       .sort(function (a, b) { return b.s - a.s || a.d.d - b.d.d; });
     if (!hits.length) { out.innerHTML = '<p class="search-none">Nothing found for “' + esc(input.value) + '”. Try another word, or browse the <a href="/contents">table of contents</a>.</p>'; return; }
-    var months = {};
-    hits.forEach(function (h) { var k = h.d.m; months[k] = months[k] || { m: h.d.m, c: h.d.c, p: h.d.p, n: 0 }; months[k].n++; });
-    var mlist = Object.keys(months).map(function (k) { return months[k]; }).sort(function (a, b) { return b.n - a.n; });
-    var html = '<h2 class="sec-h">Chapters</h2><ul class="res-months">' + mlist.slice(0, 6).map(function (m) {
-      return '<li><a href="/year/' + m.m.toLowerCase() + '"><strong>' + esc(m.m) + ': ' + esc(m.c) + '</strong><span>' + esc(m.p) + ' · ' + m.n + (m.n === 1 ? ' day' : ' days') + '</span></a></li>';
-    }).join('') + '</ul>';
-    html += '<h2 class="sec-h">Days (' + hits.length + ')</h2><ol class="res-days">' + hits.slice(0, 40).map(function (h) {
+    var html = '';
+    html += '<h2 class="sec-h">' + hits.length + (hits.length === 1 ? ' day' : ' days') + '</h2><ol class="res-days">' + hits.slice(0, 40).map(function (h) {
       var d = h.d;
-      return '<li><a href="' + d.u + '"><span class="n">Day ' + d.d + '</span><span class="t">' + esc(d.h || d.a) + '</span><span class="a">' + esc(d.p) + ' · ' + esc(d.m) + ': ' + esc(d.c) + ' · Week: ' + esc(d.w) + (d.h ? '' : ' · coming soon') + '</span></a></li>';
+      return '<li><a href="' + d.u + '"><span class="n">Day ' + d.d + '</span><span class="t">' + esc(d.h || d.a) + '</span><span class="a">' + esc(d.p) + ' · ' + esc(d.m) + ': ' + esc(d.c) + (d.h ? '' : ' · coming soon') + '</span></a></li>';
     }).join('') + '</ol>';
     out.innerHTML = html;
   }
