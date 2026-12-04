@@ -370,3 +370,5 @@ a:hover { color: var(--gold-soft); }
   .res-days .a { grid-column: 1; }
 }
 .wrap-wide.page, .wrap.page { padding-top: 2.5rem; padding-bottom: 3.5rem; }
+.cards { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+.card img[src$=".jpg"] { object-fit: contain; padding: .75rem; }

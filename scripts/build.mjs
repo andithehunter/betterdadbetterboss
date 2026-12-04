@@ -287,7 +287,7 @@ function homePage() {
     <p class="eyebrow">Introduction</p>
     <h2 class="band-h">Before you start</h2>
     <div class="cards">${INTRO.map(
-      (s, i) => `<a class="card" href="/introduction/${s.id}">${s.img ? `<img src="/img/scenes/${s.img}.svg" alt="" width="600" height="720" loading="lazy">` : `<div class="card-wheel">${wheelSvg({ size: 300 })}</div>`}<span class="card-n">Chapter ${i + 1}</span><strong>${esc(s.title)}</strong><span>${esc(s.short)}</span></a>`,
+      (s, i) => `<a class="card" href="/introduction/${s.id}">${s.img ? `<img src="${imgSrc(s.img)}" alt="" width="600" height="720" loading="lazy">` : `<div class="card-wheel">${wheelSvg({ size: 300 })}</div>`}<span class="card-n">Chapter ${i + 1}</span><strong>${esc(s.title)}</strong><span>${esc(s.short)}</span></a>`,
     ).join('')}</div>
   </div>
 </section>
@@ -336,7 +336,7 @@ function homePage() {
 <section class="band band-dark curator">
   <div class="wrap">
     <p class="eyebrow">The curator</p>
-    <p>${esc(site.curator)} has spent more than twenty years leading change in industrial companies. He is a husband and father, and he wrote the pages he needed himself.</p>
+    <p>${esc(site.curator)} has spent more than twenty years leading change in industrial companies. He is a husband and father, and he curated the pages he needed himself.</p>
     <p><a class="btn btn-ghost" href="/about">About the book and the curator</a></p>
   </div>
 </section>`;
@@ -427,7 +427,7 @@ ${items}
 }
 
 function sitemap() {
-  const paths = ['/', '/introduction', '/introduction/why', '/introduction/learn', '/introduction/use', '/introduction/grow', '/year', '/contents', '/search', '/archive', '/about', ...book.months.map((m) => monthUrl(m.month)), ...days.map((d) => dayUrl(d.day))];
+  const paths = ['/', '/introduction', '/introduction/why', '/introduction/learn', '/introduction/use', '/introduction/grow', '/introduction/ai', '/year', '/contents', '/search', '/archive', '/about', ...book.months.map((m) => monthUrl(m.month)), ...days.map((d) => dayUrl(d.day))];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${paths.map((p) => `  <url><loc>${abs(p)}</loc></url>`).join('\n')}
@@ -455,7 +455,9 @@ const INTRO = [
   { id: 'learn', title: 'What will you learn?', short: 'Three questions that run through the whole year.', img: 'home', alt: 'A father reading on the floor while his child plays' },
   { id: 'use', title: 'How should you use this book?', short: 'One page, three minutes, morning or evening.', img: 'bed', alt: 'A man reading in bed by lamplight' },
   { id: 'grow', title: 'How will it help you grow?', short: 'From inside, to outside, and back within.', img: null },
+  { id: 'ai', title: 'Is this an AI book?', short: 'Yes and no. How AI helps, and who decides.', img: 'cover', alt: 'Book cover of Better Dad, Better Boss' },
 ];
+const imgSrc = (img) => (img === 'cover' ? '/img/cover-800.jpg' : `/img/scenes/${img}.svg`);
 
 function wheelSvg({ size = 560, current } = {}) {
   const c = 300, R = 292, r1 = 196, r2 = 128;
@@ -506,10 +508,10 @@ function introNav(active) {
 
 function introIndexPage() {
   const body = `
-<header class="month-head"><div class="wrap-wide"><p class="eyebrow">Introduction</p><h1>Before you start</h1><p class="month-chapter">Four short chapters about why this book exists and how to use it.</p></div></header>
+<header class="month-head"><div class="wrap-wide"><p class="eyebrow">Introduction</p><h1>Before you start</h1><p class="month-chapter">Five short chapters about why this book exists and how to use it.</p></div></header>
 <div class="wrap-wide page">
   <div class="cards">${INTRO.map(
-    (s, i) => `<a class="card" href="/introduction/${s.id}">${s.img ? `<img src="/img/scenes/${s.img}.svg" alt="" width="600" height="720" loading="lazy">` : `<div class="card-wheel">${wheelSvg({ size: 300 })}</div>`}<span class="card-n">Chapter ${i + 1}</span><strong>${esc(s.title)}</strong><span>${esc(s.short)}</span></a>`,
+    (s, i) => `<a class="card" href="/introduction/${s.id}">${s.img ? `<img src="${imgSrc(s.img)}" alt="" width="600" height="720" loading="lazy">` : `<div class="card-wheel">${wheelSvg({ size: 300 })}</div>`}<span class="card-n">Chapter ${i + 1}</span><strong>${esc(s.title)}</strong><span>${esc(s.short)}</span></a>`,
   ).join('')}</div>
 </div>`;
   return layout({ title: 'Introduction', path: '/introduction', body, bodyClass: 'page-light' });
@@ -517,7 +519,7 @@ function introIndexPage() {
 
 function introSectionPage(s, i) {
   let html = readFileSync(join(ROOT, `src/intro/${s.id}.html`), 'utf8');
-  html = html.replace(/<h2 id="\w+">.*?<\/h2>/, '');
+  html = html.replace(/<h2 id="\w+">.*?<\/h2>/, '').replace(/\{\{CURATOR\}\}/g, esc(site.curator));
   const wide = !s.img;
   html = html.replace('{{PHASEBOXES}}', '').replace('{{WHEEL}}', '');
   const prev = INTRO[i - 1], next = INTRO[i + 1];
@@ -527,7 +529,7 @@ function introSectionPage(s, i) {
   ${introNav(s.id)}
   <div class="${wide ? 'intro-wide' : 'intro-split'}">
     <div class="prose intro-text">${html}</div>
-    ${s.img ? `<figure class="intro-img"><img src="/img/scenes/${s.img}.svg" alt="${esc(s.alt)}" width="600" height="720"></figure>` : `<figure class="wheel-fig dark intro-wheel">${wheelSvg({ size: 520 })}</figure>`}
+    ${s.img ? `<figure class="intro-img"><img src="${imgSrc(s.img)}" alt="${esc(s.alt)}" width="600" height="720"></figure>` : `<figure class="wheel-fig dark intro-wheel">${wheelSvg({ size: 520 })}</figure>`}
   </div>
   ${wide ? `<h2 class="sec-h">The four phases</h2>${phaseBoxes({ full: true })}` : ''}
   <nav class="pager" aria-label="Introduction navigation">
