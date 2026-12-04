@@ -14,7 +14,7 @@
   --cream: #f4efe6;
   --paper: #fbf9f5;
   --ink: #142033;
-  --ink-soft: #4a566a;
+  --ink-soft: #343f50;
   --line: #e3dccf;
   --font: "Gill Sans", "Gill Sans MT", "Lato", "Seravek", "Trebuchet MS", system-ui, sans-serif;
   --wrap: 42rem;
@@ -64,7 +64,7 @@ a:hover { color: var(--gold-soft); }
 .site-header nav a:hover { color: var(--gold); }
 
 .site-footer {
-  background: var(--midnight); color: #8f99a8; font-size: .85rem;
+  background: var(--midnight); color: #b8c1cd; font-size: .85rem;
   text-align: center; padding: 2rem 1.25rem 2.5rem;
   border-top: 1px solid rgba(210, 155, 69, .25);
 }
@@ -111,7 +111,7 @@ a:hover { color: var(--gold-soft); }
 .latest h2 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 1rem; font-weight: 700; }
 .latest h2 a { color: var(--cream); text-decoration: none; }
 .latest h2 a:hover { color: var(--gold-soft); }
-.latest-quote { font-style: italic; color: #c8cfd9; }
+.latest-quote { font-style: italic; color: #e3e7ec; }
 .latest-quote span { font-style: normal; color: var(--gold); font-size: .9rem; letter-spacing: .1em; text-transform: uppercase; }
 
 /* ---------- day page ---------- */
@@ -122,7 +122,7 @@ a:hover { color: var(--gold-soft); }
 }
 .day-meta {
   margin: 0 0 1.5rem; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase;
-  color: #9aa6b8; display: flex; flex-wrap: wrap; gap: .25rem .6rem;
+  color: #c3ccd8; display: flex; flex-wrap: wrap; gap: .25rem .6rem;
 }
 .day-meta .nw { white-space: nowrap; }
 .day-meta .sep { color: rgba(210, 155, 69, .6); }
@@ -228,17 +228,17 @@ a:hover { color: var(--gold-soft); }
 
 .wheel { max-width: 100%; height: auto; display: block; margin: 0 auto; font-family: var(--font); }
 .wheel-fig { margin: 2rem 0; }
-.wheel .wm path { fill: #13263d; stroke: var(--midnight); stroke-width: 2; transition: fill .2s; }
-.wheel .wm:hover path, .wheel .wm.on path { fill: #2a3d55; }
+.wheel .wm path { fill: #234569; stroke: #0b1a2c; stroke-width: 2.5; transition: fill .2s; }
+.wheel .wm:hover path, .wheel .wm.on path { fill: #31608f; }
 .wheel .wm text { fill: var(--cream); text-anchor: middle; }
 .wheel .wm-m { font-size: 17px; font-weight: 700; }
-.wheel .wm-c { font-size: 11px; fill: #a9b4c4 !important; }
+.wheel .wm-c { font-size: 11px; fill: #dfe5ec !important; }
 .wheel .wp path { fill: var(--gold); stroke: var(--midnight); stroke-width: 3; }
 .wheel .wp:nth-of-type(odd) path { fill: #b9842f; }
 .wheel .wp text { fill: var(--midnight); text-anchor: middle; font-weight: 700; }
 .wheel .wp-n { font-size: 20px; }
 .wheel .wp-t { font-size: 10px; letter-spacing: .06em; }
-.wheel .wc { fill: var(--midnight); stroke: var(--gold); stroke-width: 1.5; }
+.wheel .wc { fill: #0b1a2c; stroke: var(--gold); stroke-width: 2; }
 .wheel .wc-t { fill: var(--cream); text-anchor: middle; font-size: 14px; font-weight: 700; letter-spacing: .08em; }
 
 .page-year main { background: var(--midnight); }
@@ -254,11 +254,11 @@ a:hover { color: var(--gold-soft); }
 .month-head { background: linear-gradient(180deg, var(--midnight), var(--navy)); padding: 3rem 0; border-bottom: 3px solid var(--gold); }
 .month-head h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); margin: 0; letter-spacing: .04em; }
 .month-chapter { color: var(--gold); font-size: 1.3rem; margin: .25rem 0 .75rem; }
-.month-range { color: #9aa6b8; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; margin: 0; }
+.month-range { color: #c3ccd8; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; margin: 0; }
 .day-list li.later .t { color: var(--ink-soft); font-weight: 400; }
 .day-list li.later div { display: grid; grid-template-columns: 5.5rem 1fr; gap: .1rem 1rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
-.day-list li.later .n { color: #b9a07a; }
-.day-list li.later .a { grid-column: 2; font-size: .8rem; color: #9aa0aa; }
+.day-list li.later .n { color: #8a6a2e; }
+.day-list li.later .a { grid-column: 2; font-size: .8rem; color: #5f6878; }
 
 .intro .toc { display: flex; flex-direction: column; gap: .3rem; padding: 1rem 1.25rem; border-left: 2px solid var(--gold); background: #fff; margin-bottom: 2rem; }
 .intro h2 { font-size: 1.5rem !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--ink) !important; margin-top: 2.5rem !important; }
@@ -281,7 +281,7 @@ a:hover { color: var(--gold-soft); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .cover-link { display: inline-block; transition: transform .25s; }
 .cover-link:hover { transform: translateY(-4px); }
-.center-note { text-align: center; color: #9aa6b8; margin-top: 1rem; }
+.center-note { text-align: center; color: #c3ccd8; margin-top: 1rem; }
 .band-light .center-note { color: var(--ink-soft); }
 .sec-h { font-size: .8rem !important; letter-spacing: .2em !important; text-transform: uppercase !important; color: #9a6c22 !important; margin: 2.5rem 0 1rem !important; }
 .h-intro { font-size: clamp(1.9rem, 4.5vw, 2.8rem) !important; }
@@ -334,7 +334,7 @@ a:hover { color: var(--gold-soft); }
 .toc-month h4 { margin: 1rem 0 .25rem; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
 .toc-days { list-style: none; padding: 0; margin: 0; font-size: .9rem; }
 .toc-days a { display: grid; grid-template-columns: 2.4rem 1fr; padding: .15rem 0; text-decoration: none; color: var(--ink-soft) !important; }
-.toc-days a span { color: #b9a07a; font-variant-numeric: tabular-nums; }
+.toc-days a span { color: #8a6a2e; font-variant-numeric: tabular-nums; }
 .toc-days li.live a { color: var(--ink) !important; font-weight: 700; }
 .toc-days li.live a span { color: #9a6c22; }
 .toc-days a:hover { color: #8a5f1b !important; }
@@ -372,3 +372,31 @@ a:hover { color: var(--gold-soft); }
 .wrap-wide.page, .wrap.page { padding-top: 2.5rem; padding-bottom: 3.5rem; }
 .cards { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
 .card img[src$=".jpg"] { object-fit: contain; padding: .75rem; }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/montserrat-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/montserrat-latin-600-normal.woff2) format("woff2"); }
+.book-cover { display: block; width: min(420px, 78vw); height: auto; margin: 0 auto; box-shadow: 0 30px 80px rgba(0, 0, 0, .7), 0 0 0 1px rgba(210, 155, 69, .25); }
+.book-cover .cv-font { font-family: "Montserrat", "Gill Sans", "Lato", sans-serif; }
+
+/* ---------- round 3: contrast, phases, today ---------- */
+.wheel { filter: drop-shadow(0 0 30px rgba(210, 155, 69, .18)); }
+.wheel-fig.dark { background: radial-gradient(circle at 50% 50%, #142a44 0%, rgba(11, 26, 44, 0) 70%); border-radius: 12px; }
+.band-dark .wheel .wm path { stroke: var(--navy); }
+.pbox p { color: #dde3ea; }
+.pbox h3 a { color: var(--cream); text-decoration: none; }
+.pbox h3 a:hover { color: var(--gold); }
+.pbox-months a { color: #d3dae3 !important; }
+.phase-boxes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1000px) and (orientation: portrait), (max-width: 760px) { .phase-boxes { grid-template-columns: 1fr; } }
+.band-dark .phase-boxes { margin-top: 2.5rem; }
+.band-dark .pbox { background: #102238; border: 1px solid rgba(210, 155, 69, .3); border-top: 4px solid var(--gold); }
+.site-header nav a.nav-today { color: var(--gold); font-weight: 700; }
+.day-meta, .day-list .n, .toc-days a span, .res-days .n, .month-range, .pager a span { font-family: "Lato", sans-serif; }
+.h-sub { font-weight: 400; color: var(--ink-soft); font-size: .6em; }
+.page hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0 1rem; }
+.page h3 { margin: 1.5rem 0 .25rem; color: var(--ink); }
+.prose .subhead { color: #9a6c22; font-weight: 700; }
+@media (max-width: 640px) {
+  .site-header nav { flex-wrap: wrap; justify-content: flex-start; gap: .35rem 1rem; }
+}
+.page .pbox h3, .pbox h3 { color: var(--cream); }
+.page-light .center-note { color: var(--ink-soft); }

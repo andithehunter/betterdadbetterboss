@@ -8,12 +8,17 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, rmSync, cpSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'dist');
 const WITH_DRAFTS = process.argv.includes('--drafts');
 const site = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8'));
 const BUILD_DATE = new Date();
+// cache busting: browsers load the new CSS/JS after every change
+const ver = (f) => createHash('sha1').update(readFileSync(join(ROOT, 'static', f))).digest('hex').slice(0, 10);
+const CSS_V = ver('style.css');
+const JS_V = ver('search.js');
 
 // ---------- helpers ----------
 const esc = (s = '') =>
@@ -130,6 +135,7 @@ for (const d of days) {
   seen.add(d.day);
 }
 days.sort((a, b) => a.day - b.day);
+const TODAY_URL = days.length ? dayUrl(days[days.length - 1].day) : '';
 
 // ---------- layout ----------
 const FONT_PRELOAD = `<link rel="preload" href="/fonts/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>`;
@@ -138,9 +144,6 @@ function layout({ title, description, path, body, bodyClass = '', ogTitle, ogTyp
   const fullTitle = title ? `${title} · ${site.title}` : site.title;
   const desc = description || site.description;
   const url = abs(path);
-  const linkedinLink = site.linkedin
-    ? `<a href="${esc(site.linkedin)}" rel="me noopener">LinkedIn</a>`
-    : '';
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -154,7 +157,7 @@ function layout({ title, description, path, body, bodyClass = '', ogTitle, ogTyp
 <link rel="apple-touch-icon" href="/img/cover-480.jpg">
 <link rel="alternate" type="application/rss+xml" title="${esc(site.title)}" href="/feed.xml">
 ${FONT_PRELOAD}
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=${CSS_V}">
 <meta property="og:site_name" content="${esc(site.title)}">
 <meta property="og:type" content="${ogType}">
 <meta property="og:title" content="${esc(ogTitle || fullTitle)}">
@@ -172,8 +175,9 @@ ${extraHead}
 <header class="site-header">
   <a class="brand" href="/">Better Dad, <span>Better Boss</span></a>
   <nav aria-label="Main">
+    ${TODAY_URL ? `<a href="${TODAY_URL}" class="nav-today">Today</a>` : ''}
     <a href="/introduction">Introduction</a>
-    <a href="/year">The Year</a>
+    <a href="/introduction/grow">Phases</a>
     <a href="/contents">Contents</a>
     <a href="/search">Search</a>
     <a href="/about">About</a>
@@ -187,9 +191,8 @@ ${body}
     <a href="/archive">Archive</a>
     <a href="/about">About</a>
     <a href="/feed.xml">RSS</a>
-    ${linkedinLink}
-    <a href="/impressum">Impressum</a>
-    <a href="/datenschutz">Datenschutz</a>
+    <a href="/imprint">Imprint</a>
+    <a href="/privacy">Privacy</a>
   </div>
   <p>© ${BUILD_DATE.getFullYear()} ${esc(site.curator)}. No cookies, no tracking.</p>
 </footer>
@@ -205,7 +208,6 @@ function headerLine(d) {
 
 function dayPage(d, prev, next) {
   const url = abs(dayUrl(d.day));
-  const share = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
   const description = `“${d.quote}” (${d.author}). Day ${d.day} of ${site.title}.`;
   const body = `
 <article class="day">
@@ -238,9 +240,6 @@ function dayPage(d, prev, next) {
       <h2 id="h-ex">Exercise</h2>
       ${paragraphs(d.exercise)}
     </section>
-    <div class="share">
-      <a class="btn" href="${share}" target="_blank" rel="noopener">Share on LinkedIn</a>
-    </div>
     <nav class="pager" aria-label="Day navigation">
       ${prev ? `<a class="prev" href="${dayUrl(prev.day)}" rel="prev"><span>← Day ${prev.day}</span>${esc(prev.headline)}</a>` : '<span></span>'}
       <a class="all" href="/year/${esc(String(d.month).toLowerCase())}#day-${d.day}">${esc(d.month)}</a>
@@ -263,9 +262,6 @@ function dayPage(d, prev, next) {
 function homePage() {
   const latest = days[days.length - 1];
   const target = latest ? dayUrl(latest.day) : '/introduction';
-  const linkedinHint = site.linkedin
-    ? `<a href="${esc(site.linkedin)}" rel="noopener">Follow on LinkedIn</a> to get each new page.`
-    : `Follow along on LinkedIn to get each new page.`;
   const status = latest
     ? `<div class="latest">
         <p class="eyebrow">Today · Day ${latest.day}</p>
@@ -275,11 +271,11 @@ function homePage() {
       </div>`
     : `<div class="soon">
         <p class="eyebrow">Starting 1 January 2027</p>
-        <p>One page every day. ${linkedinHint}</p>
+        <p>One page every day.</p>
       </div>`;
   const body = `
 <section class="hero">
-  <a href="${target}" class="cover-link" aria-label="${latest ? `Open today’s page: Day ${latest.day}` : 'Read the introduction'}"><img class="cover" src="/img/cover-800.jpg" srcset="/img/cover-480.jpg 480w, /img/cover-800.jpg 800w" sizes="(max-width: 600px) 78vw, 420px" width="800" height="1189" alt="Book cover: Better Dad, Better Boss. What fathers and leaders can learn from each other. Curated by Andreas Jäger."></a>
+  <a href="${target}" class="cover-link" aria-label="${latest ? `Open today’s page: Day ${latest.day}` : 'Read the introduction'}">${coverSvg()}</a>
   ${status}
 </section>
 <section class="band band-light">
@@ -292,20 +288,16 @@ function homePage() {
   </div>
 </section>
 <section class="band band-dark">
-  <div class="wrap-wide split">
-    <figure class="wheel-fig dark">${wheelSvg({ size: 480 })}</figure>
-    <div>
-      <p class="eyebrow">The year</p>
-      <h2 class="band-h">From inside, to outside, and back within</h2>
-      <p>Four phases and twelve monthly chapters. You start with yourself, learn to master yourself, lead and connect with others, and finally let go and pass it on.</p>
-      <p><a class="btn" href="/year">Explore the year</a> <a class="btn btn-ghost" href="/contents">All 365 days</a></p>
-    </div>
-  </div>
-</section>
-<section class="band band-light">
   <div class="wrap-wide">
     <p class="eyebrow">Four phases</p>
-    <h2 class="band-h">One year, built step by step</h2>
+    <h2 class="band-h">From inside, to outside, and back within</h2>
+    <div class="split">
+      <figure class="wheel-fig dark">${wheelSvg({ size: 480 })}</figure>
+      <div>
+        <p>Four phases and twelve monthly chapters. You start with yourself, learn to master yourself, lead and connect with others, and finally let go and pass it on. Click a month in the wheel, or a phase below.</p>
+        <p><a class="btn" href="/introduction/grow">The four phases</a> <a class="btn btn-ghost" href="/contents">All 365 days</a></p>
+      </div>
+    </div>
     ${phaseBoxes()}
   </div>
 </section>
@@ -331,13 +323,6 @@ function homePage() {
       <li><strong>Three questions</strong>To think about on the way to work or before you sleep.</li>
       <li><strong>Exercise</strong>One small thing to do today.</li>
     </ol>
-  </div>
-</section>
-<section class="band band-dark curator">
-  <div class="wrap">
-    <p class="eyebrow">The curator</p>
-    <p>${esc(site.curator)} has spent more than twenty years leading change in industrial companies. He is a husband and father, and he curated the pages he needed himself.</p>
-    <p><a class="btn btn-ghost" href="/about">About the book and the curator</a></p>
   </div>
 </section>`;
   return layout({ title: '', path: '/', body, bodyClass: 'page-home' });
@@ -427,12 +412,52 @@ ${items}
 }
 
 function sitemap() {
-  const paths = ['/', '/introduction', '/introduction/why', '/introduction/learn', '/introduction/use', '/introduction/grow', '/introduction/ai', '/year', '/contents', '/search', '/archive', '/about', ...book.months.map((m) => monthUrl(m.month)), ...days.map((d) => dayUrl(d.day))];
+  const paths = ['/', '/introduction', '/introduction/why', '/introduction/learn', '/introduction/use', '/introduction/grow', '/contents', '/search', '/archive', '/about', '/imprint', '/privacy', ...book.months.map((m) => monthUrl(m.month)), ...days.map((d) => dayUrl(d.day))];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${paths.map((p) => `  <url><loc>${abs(p)}</loc></url>`).join('\n')}
 </urlset>
 `;
+}
+
+// ---------- book cover, rebuilt as SVG so the lettering stays sharp ----------
+function coverSvg() {
+  const W = '#f6f3ee', G = '#e0a33c', L = '#d29b45';
+  const t = (x, y, len, size, fill, txt, weight = 600, cls = '') =>
+    `<text x="${x}" y="${y}" textLength="${len}" lengthAdjust="spacing" font-size="${size}" font-weight="${weight}" fill="${fill}"${cls ? ` class="${cls}"` : ''}>${txt}</text>`;
+  return `<svg class="book-cover" viewBox="0 0 1029 1529" role="img" aria-label="Book cover: Better Dad, Better Boss. What fathers and leaders can learn from each other. 365 daily 3-minute practices for growth at work and at home. Curated by Andreas Jäger." xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="cvFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00050f" stop-opacity="1"/><stop offset=".12" stop-color="#00050f" stop-opacity="0"/><stop offset=".9" stop-color="#00050f" stop-opacity="0"/><stop offset="1" stop-color="#00050f" stop-opacity="1"/></linearGradient>
+</defs>
+<rect width="1029" height="1529" fill="#00050f"/>
+<image href="/img/cover-scene.jpg" x="0" y="655" width="1029" height="515" preserveAspectRatio="none"/>
+<rect x="0" y="655" width="1029" height="515" fill="url(#cvFade)"/>
+<g class="cv-font">
+${t(197, 165, 603, 113, W, 'BETTER')}
+${t(355, 280, 317, 113, G, 'DAD,')}
+${t(197, 403, 603, 113, W, 'BETTER')}
+${t(323, 518, 349, 113, G, 'BOSS')}
+${t(232, 605, 528, 28, '#e9e6e0', 'WHAT FATHERS AND LEADERS', 400)}
+${t(228, 645, 534, 28, '#e9e6e0', 'CAN LEARN FROM EACH OTHER', 400)}
+<text x="260" y="1287" font-size="28" fill="#e9e6e0" font-weight="400" textLength="470" lengthAdjust="spacing"><tspan fill="${G}" font-weight="600" font-size="31">365</tspan> DAILY 3-MINUTE PRACTICES</text>
+${t(230, 1325, 530, 28, '#e9e6e0', 'FOR GROWTH AT WORK AND AT HOME', 400)}
+${t(237, 1432, 521, 28, G, 'CURATED BY ANDREAS JÄGER', 400)}
+</g>
+<g stroke="${L}" fill="none">
+  <line x1="107" y1="83" x2="107" y2="482" stroke-width="3"/>
+  <line x1="882" y1="122" x2="882" y2="495" stroke-width="3"/>
+  <line x1="312" y1="555" x2="683" y2="555" stroke-width="2"/>
+  <line x1="262" y1="1227" x2="446" y2="1227" stroke-width="2"/>
+  <line x1="548" y1="1227" x2="730" y2="1227" stroke-width="2"/>
+  <line x1="262" y1="1355" x2="730" y2="1355" stroke-width="2"/>
+  <circle cx="497" cy="1207" r="36" stroke-width="2.5"/>
+  <rect x="480" y="1192" width="34" height="30" rx="3" stroke-width="2.5"/>
+  <line x1="480" y1="1201" x2="514" y2="1201" stroke-width="2.5"/>
+  <line x1="488" y1="1187" x2="488" y2="1195" stroke-width="2.5"/>
+  <line x1="506" y1="1187" x2="506" y2="1195" stroke-width="2.5"/>
+</g>
+<g fill="${L}">${[0, 1, 2, 3].map((c) => [0, 1, 2].map((r) => `<rect x="${485 + c * 7}" y="${1205 + r * 5.5}" width="4" height="3.5"/>`).join('')).join('')}</g>
+</svg>`;
 }
 
 // ---------- book structure ----------
@@ -455,7 +480,6 @@ const INTRO = [
   { id: 'learn', title: 'What will you learn?', short: 'Three questions that run through the whole year.', img: 'home', alt: 'A father reading on the floor while his child plays' },
   { id: 'use', title: 'How should you use this book?', short: 'One page, three minutes, morning or evening.', img: 'bed', alt: 'A man reading in bed by lamplight' },
   { id: 'grow', title: 'How will it help you grow?', short: 'From inside, to outside, and back within.', img: null },
-  { id: 'ai', title: 'Is this an AI book?', short: 'Yes and no. How AI helps, and who decides.', img: 'cover', alt: 'Book cover of Better Dad, Better Boss' },
 ];
 const imgSrc = (img) => (img === 'cover' ? '/img/cover-800.jpg' : `/img/scenes/${img}.svg`);
 
@@ -485,9 +509,9 @@ function wheelSvg({ size = 560, current } = {}) {
 
 function phaseBoxes({ full = false } = {}) {
   return `<div class="phase-boxes">${PHASES.map(
-    (p) => `<div class="pbox">
+    (p) => `<div class="pbox" id="phase-${p.n.toLowerCase()}">
   <p class="pbox-n">Phase ${p.n}</p>
-  <h3>${esc(p.name)}</h3>
+  <h3>${full ? esc(p.name) : `<a href="/introduction/grow#phase-${p.n.toLowerCase()}">${esc(p.name)}</a>`}</h3>
   <p class="pbox-sub">${esc(p.sub)}</p>
   ${full ? p.text.map((t) => `<p>${esc(t)}</p>`).join('') : ''}
   <ul class="pbox-months">${p.months
@@ -508,7 +532,7 @@ function introNav(active) {
 
 function introIndexPage() {
   const body = `
-<header class="month-head"><div class="wrap-wide"><p class="eyebrow">Introduction</p><h1>Before you start</h1><p class="month-chapter">Five short chapters about why this book exists and how to use it.</p></div></header>
+<header class="month-head"><div class="wrap-wide"><p class="eyebrow">Introduction</p><h1>Before you start</h1><p class="month-chapter">Four short chapters about why this book exists and how to use it.</p></div></header>
 <div class="wrap-wide page">
   <div class="cards">${INTRO.map(
     (s, i) => `<a class="card" href="/introduction/${s.id}">${s.img ? `<img src="${imgSrc(s.img)}" alt="" width="600" height="720" loading="lazy">` : `<div class="card-wheel">${wheelSvg({ size: 300 })}</div>`}<span class="card-n">Chapter ${i + 1}</span><strong>${esc(s.title)}</strong><span>${esc(s.short)}</span></a>`,
@@ -531,32 +555,16 @@ function introSectionPage(s, i) {
     <div class="prose intro-text">${html}</div>
     ${s.img ? `<figure class="intro-img"><img src="${imgSrc(s.img)}" alt="${esc(s.alt)}" width="600" height="720"></figure>` : `<figure class="wheel-fig dark intro-wheel">${wheelSvg({ size: 520 })}</figure>`}
   </div>
-  ${wide ? `<h2 class="sec-h">The four phases</h2>${phaseBoxes({ full: true })}` : ''}
+  ${wide ? `<h2 class="sec-h">The four phases</h2>${phaseBoxes({ full: true })}<p class="center-note">Click a month to see its guiding questions and all its days.</p>` : ''}
   <nav class="pager" aria-label="Introduction navigation">
     ${prev ? `<a class="prev" href="/introduction/${prev.id}"><span>← Chapter ${i}</span>${esc(prev.title)}</a>` : '<a class="prev" href="/introduction"><span>← Overview</span>Introduction</a>'}
     <span></span>
-    ${next ? `<a class="next" href="/introduction/${next.id}"><span>Chapter ${i + 2} →</span>${esc(next.title)}</a>` : '<a class="next" href="/year"><span>Next →</span>The year</a>'}
+    ${next ? `<a class="next" href="/introduction/${next.id}"><span>Chapter ${i + 2} →</span>${esc(next.title)}</a>` : '<a class="next" href="/contents"><span>Next →</span>All 365 days</a>'}
   </nav>
 </div>`;
   return layout({ title: s.title, path: `/introduction/${s.id}`, body, bodyClass: 'page-light' });
 }
 
-function yearPage() {
-  const body = `
-<section class="year-head">
-  <div class="wrap-wide">
-    <p class="eyebrow">The year at a glance</p>
-    <h1>Four phases. Twelve months. 365 days.</h1>
-    <figure class="wheel-fig dark">${wheelSvg({ size: 560 })}</figure>
-    <p class="center-note">Click a month in the wheel, or choose below.</p>
-  </div>
-</section>
-<section class="band band-light"><div class="wrap-wide">
-  ${phaseBoxes()}
-  <p class="center-note"><a class="btn btn-ghost" href="/contents">Full table of contents</a></p>
-</div></section>`;
-  return layout({ title: 'The Year', path: '/year', body, bodyClass: 'page-year' });
-}
 
 function weeksOf(month) {
   const weeks = [];
@@ -596,7 +604,7 @@ function monthPage(m, i) {
   ${weeks.map((w, wi) => `<section class="week"><h2>Week ${wi + 1} · ${esc(w.name)}</h2><ol class="day-list">${w.items.map(dayRow).join('')}</ol></section>`).join('')}
   <nav class="pager" aria-label="Month navigation">
     ${prev ? `<a class="prev" href="${monthUrl(prev.month)}"><span>← ${prev.month}</span>${esc(prev.chapter)}</a>` : '<span></span>'}
-    <a class="all" href="/year">The year</a>
+    <a class="all" href="/introduction/grow">Phases</a>
     ${next ? `<a class="next" href="${monthUrl(next.month)}"><span>${next.month} →</span>${esc(next.chapter)}</a>` : '<span></span>'}
   </nav>
 </div>`;
@@ -640,7 +648,7 @@ function searchPage() {
   <div id="results" aria-live="polite"></div>
   <noscript><p>Search needs JavaScript. You can also browse the <a href="/contents">table of contents</a>.</p></noscript>
 </div>
-<script src="/search.js" defer></script>`;
+<script src="/search.js?v=${JS_V}" defer></script>`;
   return layout({ title: 'Search', path: '/search', body, bodyClass: 'page-light' });
 }
 
@@ -670,11 +678,10 @@ INTRO.forEach((x, i) => write(`introduction/${x.id}.html`, introSectionPage(x, i
 write('contents.html', contentsPage());
 write('search.html', searchPage());
 write('search-index.json', searchIndex());
-write('year.html', yearPage());
 book.months.forEach((m, i) => write(`year/${monthSlug(m.month)}.html`, monthPage(m, i)));
 write('about.html', staticPage('about.html', '/about', 'About'));
-write('impressum.html', staticPage('impressum.html', '/impressum', 'Impressum', 'de'));
-write('datenschutz.html', staticPage('datenschutz.html', '/datenschutz', 'Datenschutz', 'de'));
+write('imprint.html', staticPage('imprint.html', '/imprint', 'Imprint (Impressum)'));
+write('privacy.html', staticPage('privacy.html', '/privacy', 'Privacy Policy (Datenschutzerklärung)'));
 write('404.html', staticPage('404.html', '/404', 'Page not found'));
 write('feed.xml', rss());
 write('sitemap.xml', sitemap());
