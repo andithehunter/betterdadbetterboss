@@ -187,7 +187,7 @@ ${body}
     <a href="/imprint">Imprint</a>
     <a href="/privacy">Privacy</a>
   </div>
-  <p>© ${BUILD_DATE.getFullYear()} ${esc(site.curator)}. No cookies, no tracking.</p>
+  <p>© ${BUILD_DATE.getFullYear()} ${esc(site.curator)}. No cookies.</p>
 </footer>
 </body>
 </html>
