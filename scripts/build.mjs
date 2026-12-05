@@ -585,7 +585,7 @@ function introSectionPage(s, i) {
     <div class="prose intro-text">${html}</div>
     ${!wide ? `<figure class="intro-img"><img src="${imgSrc(s.img)}" alt="${esc(s.alt)}" width="600" height="600"></figure>` : `<figure class="wheel-fig dark intro-wheel">${wheelSvg({ size: 520 })}</figure>`}
   </div>
-  ${wide ? `<h2 class="sec-h">The four phases</h2>${phaseBoxes({ full: true })}<p class="center-note">Click a month to see its guiding questions and all its days.</p>` : ''}
+  ${wide ? `<h2 class="sec-h">The four phases</h2>${phaseBoxes({ full: true })}` : ''}
   <nav class="pager" aria-label="Introduction navigation">
     ${prev ? `<a class="prev" href="/introduction/${prev.id}"><span>← Chapter ${i}</span>${esc(prev.title)}</a>` : '<a class="prev" href="/introduction"><span>← Overview</span>Introduction</a>'}
     <span></span>
@@ -627,10 +627,6 @@ function monthPage(m, i) {
   </div>
 </header>
 <div class="wrap day-body">
-  <section>
-    <h2>Guiding questions for this month</h2>
-    <ul class="questions">${m.questions.map((q) => `<li>${esc(q)}</li>`).join('')}</ul>
-  </section>
   ${weeks.map((w, wi) => `<section class="week"><h2>Week ${wi + 1} · ${esc(w.name)}</h2><ol class="day-list">${w.items.map(dayRow).join('')}</ol></section>`).join('')}
   <nav class="pager" aria-label="Month navigation">
     ${prev ? `<a class="prev" href="${monthUrl(prev.month)}"><span>← ${prev.month}</span>${esc(prev.chapter)}</a>` : '<span></span>'}
