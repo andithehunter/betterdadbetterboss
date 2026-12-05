@@ -1,4 +1,5 @@
-// Topic search for Better Dad, Better Boss. Runs fully in the browser, no tracking.
+// Topic search for Better Dad, Better Boss. Runs in the browser. The search term and the
+// number of results are logged anonymously (no IP, no cookie) to improve the search.
 (function () {
   var input = document.getElementById('q');
   var out = document.getElementById('results');
@@ -41,14 +42,24 @@
     return total;
   }
 
+  var logged = {}, lt;
+  function log(q, n) {
+    clearTimeout(lt);
+    lt = setTimeout(function () {
+      if (logged[q]) return; logged[q] = 1;
+      try { fetch('/api/search-log', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ q: q, n: n }), keepalive: true }).catch(function () {}); } catch (e) {}
+    }, 2000);
+  }
+
   function run() {
     var q = norm(input.value).trim();
-    if (q.length < 3) { out.innerHTML = ''; hint.hidden = false; return; }
+    if (q.length < 3) { clearTimeout(lt); out.innerHTML = ''; hint.hidden = false; return; }
     hint.hidden = true;
     var groups = q.split(/\s+/).filter(Boolean).map(expand);
     var hits = data.days.map(function (d) { return { d: d, s: score(d, groups) }; })
       .filter(function (h) { return h.s > 0; })
       .sort(function (a, b) { return b.s - a.s || a.d.d - b.d.d; });
+    log(q, hits.length);
     if (!hits.length) { out.innerHTML = '<p class="search-none">Nothing found for “' + esc(input.value) + '”. Try another word, or browse the <a href="/contents">table of contents</a>.</p>'; return; }
     var html = '';
     html += '<h2 class="sec-h">' + hits.length + (hits.length === 1 ? ' day' : ' days') + '</h2><ol class="res-days">' + hits.slice(0, 40).map(function (h) {
