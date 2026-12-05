@@ -33,3 +33,8 @@ npm run build      # baut nur freigegebene Tage nach dist/
 ## Datenschutz
 
 Keine Cookies, kein Tracking, keine externen Schriften oder Skripte. Schrift: Gill Sans, falls auf dem Gerät vorhanden, sonst selbst gehostetes Lato (SIL Open Font License, siehe `static/fonts/OFL-Lato.txt`).
+
+## Search log
+
+The search page logs search words anonymously (word, date, hit count) via the Pages Functions in `functions/api/`.
+Cloudflare setup: D1 database bound as `DB`, secret `STATS_KEY`. Report: `GET /api/search-stats?days=7` with `Authorization: Bearer <STATS_KEY>`.
