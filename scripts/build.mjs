@@ -669,7 +669,7 @@ function comingSoonPage(d) {
     </div>
   </header>
   <div class="day-body wrap">
-    <p>This page is not online yet. A new page appears every day.</p>
+    <p>Only today’s page is online. A new page appears every day.</p>
     <p><a class="btn" href="${TODAY_URL || '/'}">Read today’s page</a> <a class="btn btn-ghost" href="/search">Back to search</a></p>
   </div>
 </article>`;
