@@ -3,7 +3,8 @@ import { ensureTable } from './_db.js';
 
 export async function onRequestGet({ request, env }) {
   const auth = request.headers.get('Authorization') || '';
-  if (!env.STATS_KEY || auth !== 'Bearer ' + env.STATS_KEY) return new Response('Forbidden', { status: 403 });
+  if (!env.STATS_KEY) return new Response('STATS_KEY missing', { status: 503 });
+  if (auth !== 'Bearer ' + env.STATS_KEY) return new Response('Forbidden', { status: 403 });
   if (!env.DB) return Response.json({ error: 'D1 binding DB missing' }, { status: 500 });
   const days = Math.max(1, Math.min(365, parseInt(new URL(request.url).searchParams.get('days'), 10) || 7));
   const since = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);

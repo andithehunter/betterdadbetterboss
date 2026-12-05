@@ -425,7 +425,7 @@ function menuItems() {
     TODAY_URL ? { label: 'Today', href: TODAY_URL, cls: 'nav-today' } : null,
     { label: 'Introduction', href: '/introduction', sub: INTRO.map((x) => ({ label: x.title, href: `/introduction/${x.id}` })) },
     { label: 'Phases', href: '/introduction/grow', sub: PHASES.map((p) => ({ label: `Phase ${p.n} · ${p.name} · ${p.range}`, href: `/introduction/grow#phase-${p.n.toLowerCase()}` })) },
-    { label: 'Contents', href: '/contents', sub: book.months.map((m) => ({ label: `${m.month} · ${m.chapter}`, href: monthUrl(m.month) })) },
+    { label: 'Content', href: '/contents', sub: book.months.map((m) => ({ label: `${m.month} · ${m.chapter}`, href: monthUrl(m.month) })) },
     { label: 'Search', href: '/search' },
     { label: 'About', href: '/about', sub: [{ label: 'About the Curator', href: '/about#curator' }, { label: 'Is this an AI book?', href: '/about#ai' }] },
   ].filter(Boolean);
@@ -484,6 +484,14 @@ ${t(237, 1432, 521, 28, G, 'CURATED BY ANDREAS JÄGER', 400)}
 
 // ---------- book structure ----------
 const book = JSON.parse(readFileSync(join(ROOT, 'data/structure.json'), 'utf8'));
+// The day theme (Excel v63) is the fixed title of a day: a day file must match the table of contents.
+for (const d of days) {
+  const t = book.days.find((x) => x.day === d.day);
+  const norm = (v) => String(v || '').replace(/[’‘]/g, "'").trim();
+  if (!t) throw new Error(`Day ${d.day}: not in data/structure.json`);
+  if (norm(t.attribute) !== norm(d.attribute)) throw new Error(`Day ${d.day}: attribute "${d.attribute}" does not match the table of contents ("${t.attribute}")`);
+  if (t.month !== d.month || t.chapter !== d.chapter) throw new Error(`Day ${d.day}: month/chapter "${d.month} · ${d.chapter}" does not match the table of contents ("${t.month} · ${t.chapter}")`);
+}
 const phaseTexts = JSON.parse(readFileSync(join(ROOT, 'data/phases.json'), 'utf8'));
 const PHASES = [
   { n: 'I', name: 'Know Yourself', dir: 'Inside to inside', months: ['January', 'February', 'March'] },
@@ -635,10 +643,9 @@ function monthPage(m, i) {
 
 function contentsPage() {
   const body = `
-<header class="month-head"><div class="wrap-wide"><p class="eyebrow">Table of contents</p><h1>All 365 days</h1><p class="month-chapter">Four phases, twelve months, one theme for every day.</p></div></header>
+<header class="month-head"><div class="wrap-wide"><p class="eyebrow">Table of Contents</p><h1>All 365 days</h1><p class="month-chapter">Four phases, twelve months, one theme for every day.</p></div></header>
 <div class="wrap-wide page">
   <nav class="toc-jump" aria-label="Jump to month">${book.months.map((m) => `<a href="#${monthSlug(m.month)}">${m.month.slice(0, 3)}</a>`).join('')}</nav>
-  <p class="toc-intro"><a href="/introduction">Introduction</a>: ${INTRO.map((s) => `<a href="/introduction/${s.id}">${esc(s.title)}</a>`).join(' · ')}</p>
   ${PHASES.map(
     (p) => `<section class="toc-phase"><h2 class="toc-ph">Phase ${p.n} · ${esc(p.name)}</h2>
     <div class="toc-months">${p.months
@@ -655,7 +662,7 @@ function contentsPage() {
       .join('')}</div></section>`,
   ).join('')}
 </div>`;
-  return layout({ title: 'Contents', path: '/contents', body, bodyClass: 'page-light' });
+  return layout({ title: 'Table of Contents', path: '/contents', body, bodyClass: 'page-light' });
 }
 
 
