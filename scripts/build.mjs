@@ -684,7 +684,7 @@ function searchPage() {
     <label for="q" class="sr">Topic</label>
     <input id="q" name="q" type="search" placeholder="e.g. anger, Freude, Trauer, sleep" autocomplete="off">
   </form>
-  <p class="search-hint" id="hint">Type a topic to see which phase, month, week and day deal with it.</p>
+  <p class="search-hint" id="hint">Type a topic to find the daily entries about it.</p>
   <div id="results" aria-live="polite"></div>
   <noscript><p>Search needs JavaScript. You can also browse the <a href="/contents">table of contents</a>.</p></noscript>
 </div>
